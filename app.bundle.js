@@ -2138,6 +2138,7 @@
     const widgetId = getActiveFeaturableWidgetId();
     if (!widgetId) return;
     const container = document.getElementById(`featurable-${widgetId}`);
+    const wrap = document.getElementById(`featurable-wrap-${widgetId}`);
     if (!container) return;
 
     const existingScript = document.getElementById('jexora-featurable-v2-script');
@@ -2149,6 +2150,27 @@
     script.defer = true;
     script.charset = 'UTF-8';
     document.body.appendChild(script);
+
+    // Auto-reveal widget ONLY when real GMB reviews load (never show Featurable [EXAMPLE REVIEW] demo text)
+    if (wrap) {
+      let checks = 0;
+      const timer = setInterval(() => {
+        checks += 1;
+        const rawText =
+          ((container.shadowRoot && container.shadowRoot.textContent) || '') +
+          ' ' +
+          (container.textContent || '');
+        const trimmed = rawText.trim();
+        if (trimmed.length > 40) {
+          clearInterval(timer);
+          if (!/\[EXAMPLE REVIEW\]/i.test(trimmed)) {
+            wrap.classList.remove('hidden');
+          }
+        } else if (checks >= 15) {
+          clearInterval(timer);
+        }
+      }, 600);
+    }
   }
 
   function renderGoogleReviewSection() {
@@ -2169,14 +2191,14 @@
                   </span>
                 </div>
                 <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#15803D] bg-[#DCFCE7] border border-[#86EFAC] px-3 py-1.5">
-                  Live Auto-Synced from Google
+                  Verified on Google
                 </span>
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
                 Real Google Reviews for JEXORA SOLUTIONS
               </h2>
               <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
-                Every review below is synced live from our official Google Business Profile with verified reviewer profiles. Leave a review on Google and it automatically appears here.
+                We only display real, verified customer reviews from our official Google Business Profile. Leave a review on Google and it appears directly on our GMB listing.
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-3 shrink-0">
@@ -2192,8 +2214,8 @@
             </div>
           </div>
 
-          <!-- Official Live Featurable Google Reviews Widget (Real Reviewer Photos, Names & Auto-Sync) -->
-          <div class="bg-white border border-[#D5E3F8] p-4 sm:p-6 shadow-sm">
+          <!-- Official Live Featurable Google Reviews Widget (Auto-shows as soon as real GMB reviews sync — hides [EXAMPLE REVIEW] demos) -->
+          <div id="featurable-wrap-${escapeHtml(widgetId)}" class="hidden bg-white border border-[#D5E3F8] p-4 sm:p-6 shadow-sm">
             <div id="featurable-${escapeHtml(widgetId)}" data-featurable-async></div>
           </div>
         </div>
