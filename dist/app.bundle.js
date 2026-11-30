@@ -2120,77 +2120,39 @@
       .join('');
   }
 
-  let cachedLiveGmbReviews = null;
+  const DEFAULT_FEATURABLE_WIDGET_ID = '152a8ea5-09ac-4859-bc0e-4baf8dccc734';
 
-  async function loadLiveGoogleReviews() {
-    const grid = document.getElementById('jexora-google-reviews-grid');
-    if (!grid) return;
+  function getActiveFeaturableWidgetId() {
     const cfg =
       window.JexoraSEO && typeof window.JexoraSEO.getConfig === 'function'
         ? window.JexoraSEO.getConfig()
         : null;
-    const widgetId = cfg && cfg.tracking && cfg.tracking.featurableWidgetId
-      ? cfg.tracking.featurableWidgetId.trim()
-      : '';
+    const raw =
+      cfg && cfg.tracking && cfg.tracking.featurableWidgetId
+        ? cfg.tracking.featurableWidgetId.trim()
+        : '';
+    return raw || DEFAULT_FEATURABLE_WIDGET_ID;
+  }
+
+  function loadLiveGoogleReviews() {
+    const widgetId = getActiveFeaturableWidgetId();
     if (!widgetId) return;
+    const container = document.getElementById(`featurable-${widgetId}`);
+    if (!container) return;
 
-    const badgeEl = document.getElementById('jexora-gmb-count-badge');
-    if (cachedLiveGmbReviews && cachedLiveGmbReviews.length) {
-      grid.innerHTML = renderGoogleReviewCards(cachedLiveGmbReviews, true);
-      if (badgeEl) badgeEl.textContent = `${cachedLiveGmbReviews.length} Live Google Reviews`;
-      return;
-    }
+    const existingScript = document.getElementById('jexora-featurable-v2-script');
+    if (existingScript) existingScript.remove();
 
-    try {
-      const apiUrl = widgetId.startsWith('http')
-        ? widgetId
-        : `https://featurable.com/api/v1/widgets/${encodeURIComponent(widgetId)}`;
-      const res = await fetch(apiUrl);
-      if (!res.ok) return;
-      const data = await res.json();
-      const rawReviews = Array.isArray(data && data.reviews)
-        ? data.reviews
-        : Array.isArray(data && data.widget && data.widget.reviews)
-        ? data.widget.reviews
-        : [];
-      if (!rawReviews.length) return;
-
-      cachedLiveGmbReviews = rawReviews.map((r) => ({
-        name: (r.reviewer && r.reviewer.displayName) || r.author_name || 'Google Reviewer',
-        photoUrl: (r.reviewer && r.reviewer.profilePhotoUrl) || r.profile_photo_url || '',
-        rating:
-          typeof r.starRating === 'number'
-            ? r.starRating
-            : r.starRating === 'FOUR'
-            ? 4
-            : r.starRating === 'THREE'
-            ? 3
-            : r.starRating === 'TWO'
-            ? 2
-            : r.starRating === 'ONE'
-            ? 1
-            : Number(r.rating) || 5,
-        quote: r.comment || r.text || 'Rated 5 stars on Google Business Profile.',
-        subtitle: 'Verified Google Reviewer',
-        dateLabel: r.createTime
-          ? new Date(r.createTime).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })
-          : '',
-      }));
-
-      const liveGrid = document.getElementById('jexora-google-reviews-grid');
-      if (liveGrid) {
-        liveGrid.innerHTML = renderGoogleReviewCards(cachedLiveGmbReviews, true);
-        liveGrid.classList.remove('hidden');
-      }
-      if (badgeEl) {
-        badgeEl.textContent = `${cachedLiveGmbReviews.length} Verified Google Reviews`;
-        badgeEl.classList.remove('hidden');
-      }
-    } catch (_) {}
+    const script = document.createElement('script');
+    script.id = 'jexora-featurable-v2-script';
+    script.src = 'https://cdn.featurable.com/widget/v2/embed.js';
+    script.defer = true;
+    script.charset = 'UTF-8';
+    document.body.appendChild(script);
   }
 
   function renderGoogleReviewSection() {
-    const hasLive = !!(cachedLiveGmbReviews && cachedLiveGmbReviews.length);
+    const widgetId = getActiveFeaturableWidgetId();
 
     return `
       <section id="google-reviews" aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-14 sm:py-16 border-t border-[#D5E3F8]">
@@ -2206,15 +2168,15 @@
                     ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
                   </span>
                 </div>
-                <span id="jexora-gmb-count-badge" class="${hasLive ? '' : 'hidden'} text-[11px] font-bold uppercase tracking-[0.14em] text-[#15803D] bg-[#DCFCE7] border border-[#86EFAC] px-3 py-1.5">
-                  ${hasLive ? `${cachedLiveGmbReviews.length} Verified Google Reviews` : ''}
+                <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#15803D] bg-[#DCFCE7] border border-[#86EFAC] px-3 py-1.5">
+                  Live Auto-Synced from Google
                 </span>
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
                 Real Google Reviews for JEXORA SOLUTIONS
               </h2>
               <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
-                We only display real, verified customer reviews from our official Google Business Profile. Share your experience directly on Google — every review posted appears live on our GMB listing.
+                Every review below is synced live from our official Google Business Profile with verified reviewer profiles. Leave a review on Google and it automatically appears here.
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-3 shrink-0">
@@ -2230,9 +2192,9 @@
             </div>
           </div>
 
-          <!-- Live Real Google Reviews Grid (Populated automatically from GMB feed — zero fake reviews) -->
-          <div id="jexora-google-reviews-grid" class="${hasLive ? '' : 'hidden'} grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            ${hasLive ? renderGoogleReviewCards(cachedLiveGmbReviews, true) : ''}
+          <!-- Official Live Featurable Google Reviews Widget (Real Reviewer Photos, Names & Auto-Sync) -->
+          <div class="bg-white border border-[#D5E3F8] p-4 sm:p-6 shadow-sm">
+            <div id="featurable-${escapeHtml(widgetId)}" data-featurable-async></div>
           </div>
         </div>
       </section>
@@ -4154,50 +4116,7 @@
   }
 
   function showClientFeedbackToast() {
-    if (!cachedLiveGmbReviews || !cachedLiveGmbReviews.length) return;
-    const existing = document.getElementById('jexora-feedback-toast');
-    if (existing) existing.remove();
-    if (feedbackHideTimer) clearTimeout(feedbackHideTimer);
-
-    const fb = cachedLiveGmbReviews[feedbackIndex % cachedLiveGmbReviews.length];
-    feedbackIndex = (feedbackIndex + 1) % cachedLiveGmbReviews.length;
-
-    const toastHtml = `
-      <aside id="jexora-feedback-toast" role="status" aria-live="polite" class="ds-feedback-toast ds-toast-in fixed bottom-20 lg:bottom-5 left-4 sm:left-5 z-50 max-w-[340px] w-[calc(100%-2rem)] p-4">
-        <button type="button" id="close-feedback-toast" aria-label="Close client feedback" class="absolute top-2.5 right-2.5 w-6 h-6 text-[#4B638C] hover:text-[#1D58C8] flex items-center justify-center text-xs font-bold">✕</button>
-        <div class="flex items-start gap-3 pr-5">
-          <div class="w-10 h-10 bg-gradient-to-br from-[#143992] to-[#00B8FF] text-white font-bold text-xs flex items-center justify-center shrink-0">
-            ${fb.initials}
-          </div>
-          <div class="space-y-1 min-w-0">
-            <div class="flex items-center gap-1.5 flex-wrap">
-              <div class="flex items-center gap-0.5 text-[#1D58C8]">
-                ${Array(5)
-                  .fill(getSvgIcon('star', 'w-3 h-3'))
-                  .join('')}
-              </div>
-              <span class="text-[9px] font-bold uppercase tracking-[0.14em] text-[#1D58C8] bg-[#F2F7FF] border border-[#D5E3F8] px-1.5 py-0.5">${fb.service}</span>
-            </div>
-            <p class="text-xs text-[#0F2557] leading-snug font-medium">"${fb.quote}"</p>
-            <p class="text-[11px] font-bold text-[#143992] pt-0.5">${fb.name} <span class="font-normal text-[#4B638C]">· ${fb.role}</span></p>
-          </div>
-        </div>
-      </aside>
-    `;
-
-    document.body.insertAdjacentHTML('beforeend', toastHtml);
-    const toastEl = document.getElementById('jexora-feedback-toast');
-    const closeBtn = document.getElementById('close-feedback-toast');
-    if (closeBtn && toastEl) {
-      closeBtn.addEventListener('click', () => {
-        toastEl.remove();
-      });
-    }
-
-    feedbackHideTimer = setTimeout(() => {
-      const el = document.getElementById('jexora-feedback-toast');
-      if (el) el.remove();
-    }, 6800);
+    return;
   }
 
   function scheduleNextFeedbackToast() {

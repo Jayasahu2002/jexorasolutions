@@ -200,7 +200,7 @@
         ga4MeasurementId: '',
         gtmContainerId: '',
         metaPixelId: '',
-        featurableWidgetId: '',
+        featurableWidgetId: '152a8ea5-09ac-4859-bc0e-4baf8dccc734',
       },
       robotsRules:
         'User-agent: *\nAllow: /\nDisallow: /seo-admin\n\nSitemap: https://jexorasolutions.com/sitemap.xml',
