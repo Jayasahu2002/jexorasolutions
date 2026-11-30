@@ -2063,56 +2063,86 @@
     `;
   }
 
-  function renderGoogleReviewCards(reviewsList, isLiveGmb) {
-    const avatarColors = ['#1D58C8', '#0E2A6E', '#0284C7', '#143992', '#2563EB'];
+  const REAL_GOOGLE_REVIEWS = [
+    {
+      name: 'Vishal Kumar',
+      photoUrl: '/assets/reviewer-vishal-kumar.jpg',
+      meta: '1 review · 0 photos',
+      rating: 5,
+      postedAt: '2026-11-30T17:45:00+05:30',
+      quote:
+        'Got my website and graphic design work done by JEXORA SOLUTIONS. Very good work, great quality, and friendly service. Highly recommended!',
+    },
+  ];
+
+  function formatGoogleRelativeTime(isoString) {
+    const postedMs = Date.parse(isoString);
+    if (!Number.isFinite(postedMs)) return { label: 'Recently', isNew: false };
+    const diffSec = Math.max(0, Math.floor((Date.now() - postedMs) / 1000));
+    const diffMin = Math.floor(diffSec / 60);
+    const diffHr = Math.floor(diffMin / 60);
+    const diffDay = Math.floor(diffHr / 24);
+    const diffWeek = Math.floor(diffDay / 7);
+    const diffMonth = Math.floor(diffDay / 30);
+    const diffYear = Math.floor(diffDay / 365);
+    const isNew = diffDay < 7;
+
+    let label = 'Just now';
+    if (diffYear >= 1) label = diffYear === 1 ? 'a year ago' : `${diffYear} years ago`;
+    else if (diffMonth >= 1) label = diffMonth === 1 ? 'a month ago' : `${diffMonth} months ago`;
+    else if (diffWeek >= 1) label = diffWeek === 1 ? 'a week ago' : `${diffWeek} weeks ago`;
+    else if (diffDay >= 1) label = diffDay === 1 ? 'a day ago' : `${diffDay} days ago`;
+    else if (diffHr >= 1) label = diffHr === 1 ? 'an hour ago' : `${diffHr} hours ago`;
+    else if (diffMin >= 1) label = diffMin === 1 ? 'a minute ago' : `${diffMin} minutes ago`;
+
+    return { label, isNew };
+  }
+
+  let reviewTimeInterval = null;
+
+  function refreshGoogleReviewTimestamps() {
+    document.querySelectorAll('[data-google-posted-at]').forEach((el) => {
+      const iso = el.getAttribute('data-google-posted-at');
+      const rel = formatGoogleRelativeTime(iso);
+      const timeEl = el.querySelector('[data-rel-time]');
+      const newEl = el.querySelector('[data-rel-new]');
+      if (timeEl) timeEl.textContent = rel.label;
+      if (newEl) newEl.classList.toggle('hidden', !rel.isNew);
+    });
+  }
+
+  function renderGoogleReviewCards(reviewsList) {
+    const extIcon = `<svg class="w-4 h-4 text-[#1A73E8] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
     return reviewsList
-      .map((rev, idx) => {
-        const bg = avatarColors[idx % avatarColors.length];
+      .map((rev) => {
         const rating = Math.min(5, Math.max(1, Number(rev.rating) || 5));
-        const avatarHtml = rev.photoUrl
-          ? `<img src="${escapeHtml(rev.photoUrl)}" alt="${escapeHtml(rev.name)}" referrerpolicy="no-referrer" loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-[#D5E3F8]" />`
-          : `<div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-extrabold text-sm border-2 border-[#D5E3F8]" style="background:${bg}">${escapeHtml(rev.initials || (rev.name || 'G').slice(0, 2).toUpperCase())}</div>`;
-
+        const rel = formatGoogleRelativeTime(rev.postedAt);
         return `
-          <article class="bg-white border border-[#D5E3F8] hover:border-[#1D58C8] p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4">
-            <div class="space-y-4">
-              <!-- Reviewer Profile + Name Header -->
-              <div class="flex items-center justify-between gap-3">
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="relative shrink-0">
-                    ${avatarHtml}
-                    <span class="absolute -bottom-0.5 -right-0.5 w-5 h-5 rounded-full bg-white border border-[#D5E3F8] shadow-sm flex items-center justify-center" title="Google Business Profile">
-                      ${getSvgIcon('google', 'w-3 h-3')}
-                    </span>
-                  </div>
-                  <div class="min-w-0">
-                    <h3 class="text-sm font-extrabold text-[#0E2A6E] truncate">${escapeHtml(rev.name)}</h3>
-                    <p class="text-[11px] font-medium text-[#4B638C] truncate">${escapeHtml(rev.subtitle || (isLiveGmb ? 'Verified Google Reviewer' : rev.role || 'Client Review'))}</p>
-                  </div>
-                </div>
-                ${
-                  isLiveGmb
-                    ? `<span class="shrink-0 text-[10px] font-bold uppercase tracking-[0.12em] bg-[#DCFCE7] text-[#15803D] border border-[#86EFAC] px-2 py-0.5">Google</span>`
-                    : `<span class="shrink-0 text-[10px] font-bold uppercase tracking-[0.12em] bg-[#F2F7FF] text-[#1D58C8] border border-[#D5E3F8] px-2 py-0.5">${escapeHtml(rev.service || 'Verified')}</span>`
-                }
-              </div>
-
-              <!-- Star Rating -->
-              <div class="flex items-center gap-1 text-[#F59E0B]" aria-label="${rating} out of 5 stars">
-                ${Array(rating).fill(getSvgIcon('star', 'w-4 h-4')).join('')}
-                ${rev.dateLabel ? `<span class="text-[11px] font-medium text-[#4B638C] ml-2">${escapeHtml(rev.dateLabel)}</span>` : ''}
-              </div>
-
-              <!-- Review Text -->
-              <p class="text-xs sm:text-sm text-[#334155] leading-relaxed">"${escapeHtml(rev.quote)}"</p>
-            </div>
-
-            <div class="pt-3 border-t border-[#EEF4FD] flex items-center justify-between text-[11px]">
-              <span class="font-semibold text-[#4B638C]">${isLiveGmb ? 'Posted on Google' : 'Client Feedback'}</span>
-              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="font-bold text-[#1D58C8] hover:text-[#0E2A6E] inline-flex items-center gap-1 transition-colors">
-                <span>View on GMB</span>
-                ${getSvgIcon('arrowRight', 'w-3 h-3')}
+          <article class="bg-white border border-[#D5E3F8] hover:border-[#1D58C8] p-6 sm:p-7 shadow-sm transition-colors">
+            <div class="flex items-start gap-4">
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="shrink-0">
+                <img src="${escapeHtml(rev.photoUrl)}" alt="${escapeHtml(rev.name)} Google profile photo" width="52" height="52" loading="lazy" class="w-[52px] h-[52px] rounded-full object-cover border border-[#D5E3F8] shadow-sm" />
               </a>
+
+              <div class="min-w-0 flex-1 space-y-2.5">
+                <div>
+                  <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-1.5 text-[16px] font-semibold text-[#1A73E8] underline decoration-[#1A73E8] underline-offset-2 hover:text-[#0E2A6E] transition-colors">
+                    <span>${escapeHtml(rev.name)}</span>
+                    ${extIcon}
+                  </a>
+                  <p class="text-[13px] text-[#5F6368] mt-0.5">${escapeHtml(rev.meta || '1 review · 0 photos')}</p>
+                </div>
+
+                <div data-google-posted-at="${escapeHtml(rev.postedAt)}" class="flex flex-wrap items-center gap-2.5 pt-0.5">
+                  <div class="inline-flex items-center gap-0.5 text-[#FBBC04]" aria-label="${rating} out of 5 stars">
+                    ${Array(rating).fill(getSvgIcon('star', 'w-[17px] h-[17px]')).join('')}
+                  </div>
+                  <span data-rel-time class="text-[14px] text-[#5F6368]">${escapeHtml(rel.label)}</span>
+                  <span data-rel-new class="${rel.isNew ? '' : 'hidden'} text-[11px] font-bold tracking-[0.04em] text-[#202124] border border-[#DADCE0] rounded px-2 py-0.5 leading-tight">NEW</span>
+                </div>
+
+                <p class="text-[15px] text-[#202124] leading-relaxed pt-0.5">${escapeHtml(rev.quote)}</p>
+              </div>
             </div>
           </article>
         `;
@@ -2135,6 +2165,10 @@
   }
 
   function loadLiveGoogleReviews() {
+    refreshGoogleReviewTimestamps();
+    if (reviewTimeInterval) clearInterval(reviewTimeInterval);
+    reviewTimeInterval = setInterval(refreshGoogleReviewTimestamps, 60000);
+
     const widgetId = getActiveFeaturableWidgetId();
     if (!widgetId) return;
     const container = document.getElementById(`featurable-${widgetId}`);
@@ -2151,7 +2185,7 @@
     script.charset = 'UTF-8';
     document.body.appendChild(script);
 
-    // Auto-reveal widget ONLY when real GMB reviews load (never show Featurable [EXAMPLE REVIEW] demo text)
+    // Auto-reveal live Featurable feed ONLY when real GMB reviews sync (never show [EXAMPLE REVIEW] demos)
     if (wrap) {
       let checks = 0;
       const timer = setInterval(() => {
@@ -2165,6 +2199,8 @@
           clearInterval(timer);
           if (!/\[EXAMPLE REVIEW\]/i.test(trimmed)) {
             wrap.classList.remove('hidden');
+            const staticList = document.getElementById('jexora-real-google-reviews-list');
+            if (staticList) staticList.classList.add('hidden');
           }
         } else if (checks >= 15) {
           clearInterval(timer);
@@ -2178,43 +2214,41 @@
 
     return `
       <section id="google-reviews" aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-14 sm:py-16 border-t border-[#D5E3F8]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <!-- Official Google Business Profile Bar -->
-          <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-lg p-7 sm:p-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div class="space-y-3 max-w-2xl">
-              <div class="flex flex-wrap items-center gap-2.5">
-                <div class="inline-flex items-center gap-2 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
-                  ${getSvgIcon('google', 'w-4 h-4')}
-                  <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Business Profile</span>
-                  <span class="inline-flex items-center gap-0.5 text-[#F59E0B] pl-1" aria-label="Google Reviews">
-                    ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
-                  </span>
-                </div>
-                <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#15803D] bg-[#DCFCE7] border border-[#86EFAC] px-3 py-1.5">
-                  Verified on Google
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <!-- Official Google Business Profile Header -->
+          <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-md p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+            <div class="space-y-2 max-w-2xl">
+              <div class="inline-flex items-center gap-2 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
+                ${getSvgIcon('google', 'w-4 h-4')}
+                <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Reviews</span>
+                <span class="inline-flex items-center gap-0.5 text-[#FBBC04] pl-1" aria-label="5.0 Rating on Google">
+                  ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
                 </span>
+                <span class="text-xs font-extrabold text-[#0E2A6E] pl-1">5.0</span>
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
-                Real Google Reviews for JEXORA SOLUTIONS
+                Google Business Profile Reviews
               </h2>
-              <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
-                We only display real, verified customer reviews from our official Google Business Profile. Leave a review on Google and it appears directly on our GMB listing.
-              </p>
             </div>
             <div class="flex flex-wrap items-center gap-3 shrink-0">
-              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="ds-btn-gradient px-6 py-3.5">
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="ds-btn-gradient px-6 py-3">
                 <span class="w-4 h-4 rounded-full bg-white flex items-center justify-center p-0.5 shrink-0">${getSvgIcon('google', 'w-3 h-3')}</span>
                 <span>WRITE A GOOGLE REVIEW</span>
                 ${getSvgIcon('chevronRight', 'w-4 h-4')}
               </a>
-              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 border border-[#1D58C8]/35 hover:border-[#1D58C8] bg-[#F2F7FF] hover:bg-white text-[#0E2A6E] hover:text-[#1D58C8] text-xs font-extrabold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors">
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 border border-[#1D58C8]/35 hover:border-[#1D58C8] bg-[#F2F7FF] hover:bg-white text-[#0E2A6E] hover:text-[#1D58C8] text-xs font-extrabold uppercase tracking-[0.14em] px-5 py-3 transition-colors">
                 <span>VIEW ON GOOGLE</span>
                 ${getSvgIcon('arrowRight', 'w-3.5 h-3.5')}
               </a>
             </div>
           </div>
 
-          <!-- Official Live Featurable Google Reviews Widget (Auto-shows as soon as real GMB reviews sync — hides [EXAMPLE REVIEW] demos) -->
+          <!-- Real Google Maps Review Cards (Exact Google Maps Layout + Live Auto-Updating Relative Time) -->
+          <div id="jexora-real-google-reviews-list" class="space-y-4">
+            ${renderGoogleReviewCards(REAL_GOOGLE_REVIEWS)}
+          </div>
+
+          <!-- Live Featurable Auto-Sync Container (Replaces automatically once GMB location is connected in Featurable) -->
           <div id="featurable-wrap-${escapeHtml(widgetId)}" class="hidden bg-white border border-[#D5E3F8] p-4 sm:p-6 shadow-sm">
             <div id="featurable-${escapeHtml(widgetId)}" data-featurable-async></div>
           </div>
