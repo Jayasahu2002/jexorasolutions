@@ -2213,36 +2213,8 @@
     const widgetId = getActiveFeaturableWidgetId();
 
     return `
-      <section id="google-reviews" aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-14 sm:py-16 border-t border-[#D5E3F8]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <!-- Official Google Business Profile Header -->
-          <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-md p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-            <div class="space-y-2 max-w-2xl">
-              <div class="inline-flex items-center gap-2 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
-                ${getSvgIcon('google', 'w-4 h-4')}
-                <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Reviews</span>
-                <span class="inline-flex items-center gap-0.5 text-[#FBBC04] pl-1" aria-label="5.0 Rating on Google">
-                  ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
-                </span>
-                <span class="text-xs font-extrabold text-[#0E2A6E] pl-1">5.0</span>
-              </div>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
-                Google Business Profile Reviews
-              </h2>
-            </div>
-            <div class="flex flex-wrap items-center gap-3 shrink-0">
-              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="ds-btn-gradient px-6 py-3">
-                <span class="w-4 h-4 rounded-full bg-white flex items-center justify-center p-0.5 shrink-0">${getSvgIcon('google', 'w-3 h-3')}</span>
-                <span>WRITE A GOOGLE REVIEW</span>
-                ${getSvgIcon('chevronRight', 'w-4 h-4')}
-              </a>
-              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 border border-[#1D58C8]/35 hover:border-[#1D58C8] bg-[#F2F7FF] hover:bg-white text-[#0E2A6E] hover:text-[#1D58C8] text-xs font-extrabold uppercase tracking-[0.14em] px-5 py-3 transition-colors">
-                <span>VIEW ON GOOGLE</span>
-                ${getSvgIcon('arrowRight', 'w-3.5 h-3.5')}
-              </a>
-            </div>
-          </div>
-
+      <section id="google-reviews" aria-label="Google Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-12 sm:py-14 border-t border-[#D5E3F8]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <!-- Real Google Maps Review Cards (Exact Google Maps Layout + Live Auto-Updating Relative Time) -->
           <div id="jexora-real-google-reviews-list" class="space-y-4">
             ${renderGoogleReviewCards(REAL_GOOGLE_REVIEWS)}
