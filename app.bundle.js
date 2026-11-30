@@ -631,48 +631,7 @@
     'Above $5,000',
   ];
 
-  const CLIENT_FEEDBACKS = [
-    {
-      initials: 'RS',
-      name: 'Rohan Sharma',
-      role: 'Owner, Spice Courtyard · Hospitality',
-      service: 'Local SEO & Reels',
-      quote:
-        'JEXORA SOLUTIONS transformed our Instagram reels and search visibility — weekend table bookings jumped noticeably within the first month!',
-    },
-    {
-      initials: 'ET',
-      name: 'Elena Thompson',
-      role: 'Founder, Lumina Wellness · Global Studio',
-      service: 'Website & SEO',
-      quote:
-        'Clean, fast landing pages paired with AEO & SEO strategy brought us consistent qualified consultation leads without wasting ad spend.',
-    },
-    {
-      initials: 'AK',
-      name: 'Aman Kapoor',
-      role: 'Director, Horizon Realty · Real Estate',
-      service: 'Meta & WhatsApp Ads',
-      quote:
-        'Their Click-to-WhatsApp lead funnel gave our sales team direct buyer conversations daily. Transparent reporting and super responsive team.',
-    },
-    {
-      initials: 'SB',
-      name: 'Sophie Bennett',
-      role: 'Creative Lead, Atelier Mode · Fashion',
-      service: 'Social Media & Graphics',
-      quote:
-        'From campaign graphics to paid social creatives and reels, JEXORA elevated our online presence to luxury retail standards seamlessly.',
-    },
-    {
-      initials: 'NV',
-      name: 'Neha Verma',
-      role: 'Founder, Aura Holistic Retreat · Wellness',
-      service: 'Google Ads & Web Design',
-      quote:
-        'Jigyasa and her team truly listen first. Our retreat enquiries grew steadily across both organic search and targeted Google campaigns.',
-    },
-  ];
+  const CLIENT_FEEDBACKS = [];
 
   const BLOG_POSTS = [
     {
@@ -2221,40 +2180,41 @@
       const liveGrid = document.getElementById('jexora-google-reviews-grid');
       if (liveGrid) {
         liveGrid.innerHTML = renderGoogleReviewCards(cachedLiveGmbReviews, true);
+        liveGrid.classList.remove('hidden');
       }
-      if (badgeEl) badgeEl.textContent = `${cachedLiveGmbReviews.length} Live Google Reviews`;
+      if (badgeEl) {
+        badgeEl.textContent = `${cachedLiveGmbReviews.length} Verified Google Reviews`;
+        badgeEl.classList.remove('hidden');
+      }
     } catch (_) {}
   }
 
   function renderGoogleReviewSection() {
-    const initialList = cachedLiveGmbReviews && cachedLiveGmbReviews.length
-      ? cachedLiveGmbReviews
-      : CLIENT_FEEDBACKS;
-    const isLive = !!(cachedLiveGmbReviews && cachedLiveGmbReviews.length);
+    const hasLive = !!(cachedLiveGmbReviews && cachedLiveGmbReviews.length);
 
     return `
-      <section id="google-reviews" aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-16 sm:py-20 border-t border-[#D5E3F8]">
+      <section id="google-reviews" aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-14 sm:py-16 border-t border-[#D5E3F8]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <!-- Top GMB Summary & Review CTA Header -->
+          <!-- Official Google Business Profile Bar -->
           <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-lg p-7 sm:p-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div class="space-y-3 max-w-2xl">
               <div class="flex flex-wrap items-center gap-2.5">
                 <div class="inline-flex items-center gap-2 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
                   ${getSvgIcon('google', 'w-4 h-4')}
                   <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Business Profile</span>
-                  <span class="inline-flex items-center gap-0.5 text-[#F59E0B] pl-1" aria-label="5 Stars">
+                  <span class="inline-flex items-center gap-0.5 text-[#F59E0B] pl-1" aria-label="Google Reviews">
                     ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
                   </span>
                 </div>
-                <span id="jexora-gmb-count-badge" class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#1D58C8] bg-[#EEF4FD] border border-[#D5E3F8] px-3 py-1.5">
-                  ${isLive ? `${initialList.length} Live Google Reviews` : `${initialList.length} Client Reviews`}
+                <span id="jexora-gmb-count-badge" class="${hasLive ? '' : 'hidden'} text-[11px] font-bold uppercase tracking-[0.14em] text-[#15803D] bg-[#DCFCE7] border border-[#86EFAC] px-3 py-1.5">
+                  ${hasLive ? `${cachedLiveGmbReviews.length} Verified Google Reviews` : ''}
                 </span>
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
-                What Clients Say About JEXORA SOLUTIONS
+                Real Google Reviews for JEXORA SOLUTIONS
               </h2>
               <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
-                Read verified feedback from our clients or share your experience directly on our official Google Business Profile — every review submitted on Google appears live on our GMB listing.
+                We only display real, verified customer reviews from our official Google Business Profile. Share your experience directly on Google — every review posted appears live on our GMB listing.
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-3 shrink-0">
@@ -2264,15 +2224,15 @@
                 ${getSvgIcon('chevronRight', 'w-4 h-4')}
               </a>
               <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 border border-[#1D58C8]/35 hover:border-[#1D58C8] bg-[#F2F7FF] hover:bg-white text-[#0E2A6E] hover:text-[#1D58C8] text-xs font-extrabold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors">
-                <span>VIEW ALL ON GOOGLE</span>
+                <span>VIEW ON GOOGLE</span>
                 ${getSvgIcon('arrowRight', 'w-3.5 h-3.5')}
               </a>
             </div>
           </div>
 
-          <!-- All Reviews Grid (Reviewer Profile Avatar + Name + Stars + Review) -->
-          <div id="jexora-google-reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            ${renderGoogleReviewCards(initialList, isLive)}
+          <!-- Live Real Google Reviews Grid (Populated automatically from GMB feed — zero fake reviews) -->
+          <div id="jexora-google-reviews-grid" class="${hasLive ? '' : 'hidden'} grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${hasLive ? renderGoogleReviewCards(cachedLiveGmbReviews, true) : ''}
           </div>
         </div>
       </section>
@@ -3105,17 +3065,13 @@
               </p>
 
               <div class="space-y-3 pt-1 text-xs sm:text-[13px]">
-                <a href="${SOCIAL_LINKS.whatsappBase}?text=Hello%20JEXORA%20SOLUTIONS%2C%20I%20would%20like%20to%20discuss%20my%20business." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-white/90 hover:text-[#4ADE80] transition-colors">
-                  <span class="ds-wa-icon-anim shrink-0">${getSvgIcon('whatsapp', 'w-[18px] h-[18px] text-[#25D366]')}</span>
-                  <span class="font-semibold">Chat on WhatsApp</span>
-                </a>
-                <a href="mailto:solutionsjexora@gmail.com" class="flex items-center gap-3 text-white/85 hover:text-[#7DD8FF] transition-colors">
+                <a href="mailto:solutionsjexora@gmail.com" class="flex items-center gap-3 text-white/90 hover:text-[#7DD8FF] transition-colors">
                   <span class="text-[#7DD8FF] shrink-0">${getSvgIcon('mail', 'w-4 h-4')}</span>
                   <span class="break-all">solutionsjexora@gmail.com</span>
                 </a>
-                <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="flex items-center gap-3 text-white/90 hover:text-[#FBBF24] transition-colors">
-                  <span class="w-4 h-4 rounded-full bg-white flex items-center justify-center p-0.5 shrink-0">${getSvgIcon('google', 'w-3 h-3')}</span>
-                  <span class="font-semibold">Review Us on Google ★</span>
+                <a href="${SOCIAL_LINKS.whatsappBase}?text=Hello%20JEXORA%20SOLUTIONS%2C%20I%20would%20like%20to%20discuss%20my%20business." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-white/90 hover:text-[#4ADE80] transition-colors">
+                  <span class="ds-wa-icon-anim shrink-0">${getSvgIcon('whatsapp', 'w-[18px] h-[18px] text-[#25D366]')}</span>
+                  <span class="font-semibold">Chat on WhatsApp</span>
                 </a>
               </div>
 
@@ -3163,24 +3119,26 @@
               </ul>
             </div>
 
-            <!-- Column 5: FIND US (Google Business Profile Map) -->
-            <div class="lg:col-span-3 space-y-4">
-              <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7DD8FF]">FIND US ON GOOGLE</h3>
-              <div class="overflow-hidden border border-white/25 bg-[#0E2A6E] shadow-lg">
+            <!-- Column 5: FIND US (Reference Style: Info + Rounded Google Map + Open in Google Maps) -->
+            <div class="lg:col-span-3 space-y-3.5">
+              <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7DD8FF]">FIND US</h3>
+              <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed">
+                JEXORA SOLUTIONS · International Digital Marketing Agency · Serving Businesses Worldwide
+              </p>
+              <div class="rounded-xl overflow-hidden border border-white/25 bg-white shadow-lg">
                 <iframe
-                  title="JEXORA SOLUTIONS Google Business Profile Map"
+                  title="JEXORA SOLUTIONS Google Maps Location"
                   src="https://maps.google.com/maps?q=JEXORA%20SOLUTIONS&t=&z=14&ie=UTF8&iwloc=&output=embed"
                   width="100%"
-                  height="168"
+                  height="160"
                   style="border:0; display:block;"
                   loading="lazy"
                   referrerpolicy="no-referrer-when-downgrade"
                 ></iframe>
               </div>
-              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 text-xs font-bold text-[#7DD8FF] hover:text-white transition-colors">
-                ${getSvgIcon('mapPin', 'w-3.5 h-3.5 shrink-0')}
-                <span>Open Google Business Profile &amp; Reviews</span>
-                ${getSvgIcon('arrowRight', 'w-3.5 h-3.5 shrink-0')}
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 text-xs sm:text-[13px] font-medium text-white/85 hover:text-[#7DD8FF] transition-colors">
+                ${getSvgIcon('mapPin', 'w-4 h-4 text-[#7DD8FF] shrink-0')}
+                <span>Open in Google Maps</span>
               </a>
             </div>
           </div>
@@ -4196,12 +4154,13 @@
   }
 
   function showClientFeedbackToast() {
+    if (!cachedLiveGmbReviews || !cachedLiveGmbReviews.length) return;
     const existing = document.getElementById('jexora-feedback-toast');
     if (existing) existing.remove();
     if (feedbackHideTimer) clearTimeout(feedbackHideTimer);
 
-    const fb = CLIENT_FEEDBACKS[feedbackIndex % CLIENT_FEEDBACKS.length];
-    feedbackIndex = (feedbackIndex + 1) % CLIENT_FEEDBACKS.length;
+    const fb = cachedLiveGmbReviews[feedbackIndex % cachedLiveGmbReviews.length];
+    feedbackIndex = (feedbackIndex + 1) % cachedLiveGmbReviews.length;
 
     const toastHtml = `
       <aside id="jexora-feedback-toast" role="status" aria-live="polite" class="ds-feedback-toast ds-toast-in fixed bottom-20 lg:bottom-5 left-4 sm:left-5 z-50 max-w-[340px] w-[calc(100%-2rem)] p-4">
@@ -4294,10 +4253,7 @@
       }
     }
 
-    // Client feedback toast strictly every 30 minutes (persisted in localStorage)
-    if (!feedbackTimer) {
-      scheduleNextFeedbackToast();
-    }
+    // Virtual feedback toasts disabled — only real live GMB reviews are shown on the site
   }
 
   function bootstrapApp() {
