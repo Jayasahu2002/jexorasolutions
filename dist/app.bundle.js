@@ -4,6 +4,7 @@
     instagram: 'https://www.instagram.com/jexorasolutions/',
     linkedin: 'https://www.linkedin.com/in/jaya-sahu01/',
     whatsappBase: 'https://wa.me/917427837194',
+    gmb: 'https://www.google.com/search?q=JEXORA%20SOLUTIONS&stick=H4sIAAAAAAAAAONgU1I1qEhMS0y0NE0yTzZJS0qysDS1MqiwsEyzSDE1tkgzSDM2Nk0yW8Qq4OUa4R_kqBDs7xMa4unvFwwABBP0yjwAAAA',
   };
 
   const HERO_SLIDES = [
@@ -675,6 +676,33 @@
 
   const BLOG_POSTS = [
     {
+      slug: 'digital-marketing-services-for-small-businesses',
+      category: 'Small Business Growth',
+      categoryKey: 'search',
+      date: 'November 29, 2026',
+      updatedDate: 'November 29, 2026',
+      dateIso: '2026-11-29',
+      readTime: '14 min read',
+      author: 'JEXORA SOLUTIONS Editorial Team',
+      authorRole: 'Digital Marketing & SEO Content Team',
+      serviceLink: 'SEO Optimization',
+      image: '/assets/digital-marketing-services-for-small-businesses.jpg',
+      imageAlt: 'Digital marketing services for small businesses.',
+      richArticle: true,
+      seoTitle: 'Digital Marketing Services for Small Businesses',
+      seoKeywords:
+        'Digital Marketing Services for Small Businesses, Digital Marketing for Small Business, Small Business Digital Marketing, Affordable Digital Marketing Services, SEO Services for Small Businesses, Social Media Marketing for Small Business, Digital Marketing Agency for Small Business, Local SEO for Small Businesses, Online Marketing Strategies for Small Business, Lead Generation for Small Businesses, Small Business Marketing Strategies',
+      title: 'Digital Marketing Services for Small Businesses: 10 Ways to Grow Your Business Online',
+      excerpt:
+        'Discover digital marketing services for small businesses, from SEO and social media to Google Ads and lead generation. Grow your business online.',
+      keyTakeaways: [
+        'Compare the 10 essential digital marketing services for small businesses with real-world examples.',
+        'See which channels work best across 7 small business industries — from restaurants and salons to startups.',
+        'Follow a practical 90-day roadmap and track the 7 metrics that prove real lead and revenue growth.',
+      ],
+      sections: [],
+    },
+    {
       slug: 'aeo-geo-ai-search-guide-2026',
       category: 'Search & AI',
       categoryKey: 'search',
@@ -985,6 +1013,8 @@
       fileText: `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>`,
       phone: `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
       mail: `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`,
+      google: `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.65z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.44 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.28v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.28 14.29A7.18 7.18 0 0 1 4.9 12c0-.79.14-1.56.38-2.29v-3.1H1.28A12 12 0 0 0 0 12c0 1.94.46 3.77 1.28 5.39l4-3.1z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.61l4 3.1C6.23 6.87 8.88 4.76 12 4.76z"/></svg>`,
+      googleMono: `<svg class="${cls}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>`,
     };
     return icons[name] || icons.search;
   }
@@ -1110,6 +1140,7 @@
               <a href="${SOCIAL_LINKS.facebook}" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-white/90 hover:text-[#7DD8FF] transition-colors">${getSvgIcon('facebook', 'w-4 h-4')}</a>
               <a href="${SOCIAL_LINKS.instagram}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-white/90 hover:text-[#7DD8FF] transition-colors">${getSvgIcon('instagram', 'w-4 h-4')}</a>
               <a href="${SOCIAL_LINKS.linkedin}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-white/90 hover:text-[#7DD8FF] transition-colors">${getSvgIcon('linkedin', 'w-4 h-4')}</a>
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review aria-label="Google Business Profile" title="JEXORA SOLUTIONS on Google Business Profile" class="text-white/90 hover:text-[#7DD8FF] transition-colors">${getSvgIcon('googleMono', 'w-4 h-4')}</a>
               <a href="${SOCIAL_LINKS.whatsappBase}?text=Hello%20JEXORA%20SOLUTIONS" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="inline-flex items-center justify-center">
                 <span class="ds-wa-icon-anim">${getSvgIcon('whatsapp', 'w-[18px] h-[18px] text-[#25D366]')}</span>
               </a>
@@ -2067,7 +2098,46 @@
             </div>
           </div>
         </section>
+
+        ${renderGoogleReviewSection()}
       </main>
+    `;
+  }
+
+  function renderGoogleReviewSection() {
+    return `
+      <section aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-14 sm:py-16 border-t border-[#D5E3F8]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-lg p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="space-y-3 max-w-2xl">
+              <div class="inline-flex items-center gap-2.5 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
+                ${getSvgIcon('google', 'w-4 h-4')}
+                <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Business Profile</span>
+                <span class="inline-flex items-center gap-0.5 text-[#F59E0B] pl-1" aria-label="5 Stars">
+                  ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
+                </span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
+                Share Your Experience With JEXORA SOLUTIONS on Google
+              </h2>
+              <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
+                Have you worked with our team? Post your rating and review directly on our official Google Business Profile — every review submitted on Google appears live on our GMB listing and helps businesses worldwide discover us.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="ds-btn-gradient px-6 py-3.5">
+                <span class="w-4 h-4 rounded-full bg-white flex items-center justify-center p-0.5 shrink-0">${getSvgIcon('google', 'w-3 h-3')}</span>
+                <span>WRITE A GOOGLE REVIEW</span>
+                ${getSvgIcon('chevronRight', 'w-4 h-4')}
+              </a>
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 border border-[#1D58C8]/35 hover:border-[#1D58C8] bg-[#F2F7FF] hover:bg-white text-[#0E2A6E] hover:text-[#1D58C8] text-xs font-extrabold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors">
+                <span>VIEW ON GOOGLE</span>
+                ${getSvgIcon('arrowRight', 'w-3.5 h-3.5')}
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
     `;
   }
 
@@ -2478,9 +2548,15 @@
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-[#D5E3F8]">
                   <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white shrink-0">
-                      <img src="/assets/founder-jigyasa-sahu.jpg" alt="${featured.author}" class="w-full h-full object-cover object-top" />
-                    </div>
+                    ${
+                      featured.author === 'Jigyasa Sahu'
+                        ? `<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white shrink-0">
+                            <img src="/assets/founder-jigyasa-sahu.jpg" alt="${featured.author}" class="w-full h-full object-cover object-top" />
+                          </div>`
+                        : `<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white p-1.5 shrink-0 flex items-center justify-center">
+                            <img src="/assets/jexora-logo.png" alt="${featured.author}" class="w-full h-full object-contain" />
+                          </div>`
+                    }
                     <div>
                       <p class="text-xs font-extrabold text-[#0F2557]">${featured.author}</p>
                       <p class="text-[11px] text-[#4B638C]">${featured.authorRole}</p>
@@ -2534,6 +2610,10 @@
     const post = BLOG_POSTS.find((p) => p.slug === slug) || BLOG_POSTS[0];
     const related = BLOG_POSTS.filter((p) => p.slug !== post.slug).slice(0, 3);
     const isFounder = post.author === 'Jigyasa Sahu';
+    const richPlugin =
+      post.richArticle && window.JEXORA_RICH_BLOGS && window.JEXORA_RICH_BLOGS[post.slug]
+        ? window.JEXORA_RICH_BLOGS[post.slug]
+        : null;
 
     return `
       <main>
@@ -2551,12 +2631,17 @@
 
             <div class="flex flex-wrap items-center gap-3">
               <span class="bg-[#00B8FF]/20 border border-[#7DD8FF]/50 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[#7DD8FF]">${post.category}</span>
-              <span class="text-xs font-semibold text-white/75">${post.date}</span>
+              <span class="text-xs font-semibold text-white/80">Published: ${post.date}</span>
+              ${
+                post.updatedDate
+                  ? `<span class="text-[#00B8FF]">•</span><span class="text-xs font-semibold text-white/80">Updated: ${post.updatedDate}</span>`
+                  : ''
+              }
               <span class="text-[#00B8FF]">•</span>
-              <span class="text-xs font-semibold text-white/75">${post.readTime}</span>
+              <span class="text-xs font-semibold text-white/80">${post.readTime}</span>
             </div>
 
-            <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold text-white tracking-tight leading-[1.12]">${post.title}</h1>
+            <h1 class="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-white tracking-tight leading-[1.14]">${post.title}</h1>
             <p class="text-sm sm:text-base text-white/80 leading-relaxed">${post.excerpt}</p>
 
             <div class="flex items-center gap-3 pt-2">
@@ -2565,7 +2650,9 @@
                   ? `<div class="w-11 h-11 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white shrink-0">
                       <img src="/assets/founder-jigyasa-sahu.jpg" alt="${post.author}" class="w-full h-full object-cover object-top" />
                     </div>`
-                  : `<div class="w-11 h-11 rounded-full bg-[#1D58C8] border-2 border-[#7DD8FF] flex items-center justify-center text-white text-xs font-extrabold shrink-0">JX</div>`
+                  : `<div class="w-11 h-11 rounded-full bg-white border-2 border-[#7DD8FF] p-1.5 flex items-center justify-center shrink-0">
+                      <img src="/assets/jexora-logo.png" alt="${post.author}" class="w-full h-full object-contain" />
+                    </div>`
               }
               <div>
                 <p class="text-sm font-extrabold text-white">${post.author}</p>
@@ -2575,12 +2662,16 @@
           </div>
         </section>
 
-        <section class="bg-white text-[#0F2557] py-12 sm:py-16">
+        <article class="bg-white text-[#0F2557] py-12 sm:py-16">
           <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div class="border border-[#D5E3F8] shadow-xl overflow-hidden bg-[#0E2A6E]">
-              <img src="${post.image}" alt="${escapeHtml(post.title)}" class="w-full h-auto max-h-[460px] object-cover object-center" />
+              <img src="${post.image}" alt="${escapeHtml(post.imageAlt || post.title)}" width="1200" height="675" fetchpriority="high" decoding="async" class="w-full h-auto max-h-[480px] object-cover object-center block" />
             </div>
 
+            ${
+              richPlugin
+                ? richPlugin.renderHtml(post)
+                : `
             <div class="bg-[#F2F7FF] border border-[#D5E3F8] border-l-4 border-l-[#1D58C8] p-6 sm:p-8 space-y-4">
               <p class="ds-eyebrow-dark">KEY TAKEAWAYS</p>
               <ul class="space-y-3">
@@ -2630,8 +2721,10 @@
                 </a>
               </div>
             </div>
+            `
+            }
           </div>
-        </section>
+        </article>
 
         <!-- Related Articles -->
         <section class="bg-[#F2F7FF] text-[#0E2A6E] py-16 sm:py-20 border-t border-[#D5E3F8]">
@@ -2840,6 +2933,8 @@
             </div>
           </div>
         </section>
+
+        ${renderGoogleReviewSection()}
       </main>
     `;
   }
@@ -2880,12 +2975,17 @@
                   <span class="text-[#7DD8FF] shrink-0">${getSvgIcon('mail', 'w-4 h-4')}</span>
                   <span>solutionsjexora@gmail.com</span>
                 </a>
+                <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="flex items-center gap-3 text-white/90 hover:text-[#FBBF24] transition-colors">
+                  <span class="w-4 h-4 rounded-full bg-white flex items-center justify-center p-0.5 shrink-0">${getSvgIcon('google', 'w-3 h-3')}</span>
+                  <span class="font-semibold">Review Us on Google ★</span>
+                </a>
               </div>
 
               <div class="flex items-center gap-2.5 pt-2">
                 <a href="${SOCIAL_LINKS.facebook}" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 border border-white/25 hover:border-[#00B8FF] hover:text-[#00B8FF] flex items-center justify-center text-white transition-colors">${getSvgIcon('facebook', 'w-4 h-4')}</a>
                 <a href="${SOCIAL_LINKS.instagram}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 border border-white/25 hover:border-[#00B8FF] hover:text-[#00B8FF] flex items-center justify-center text-white transition-colors">${getSvgIcon('instagram', 'w-4 h-4')}</a>
                 <a href="${SOCIAL_LINKS.linkedin}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 border border-white/25 hover:border-[#00B8FF] hover:text-[#00B8FF] flex items-center justify-center text-white transition-colors">${getSvgIcon('linkedin', 'w-4 h-4')}</a>
+                <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review aria-label="Google Business Profile" title="JEXORA SOLUTIONS on Google Business Profile" class="w-9 h-9 border border-white/25 hover:border-[#00B8FF] hover:text-[#00B8FF] flex items-center justify-center text-white transition-colors">${getSvgIcon('googleMono', 'w-4 h-4')}</a>
               </div>
             </div>
 
@@ -3382,6 +3482,66 @@
       });
     });
 
+    // Blog Table of Contents Smooth Scroll, Active Highlight & Share Copy
+    const tocNav = document.getElementById('blog-toc');
+    if (tocNav) {
+      const tocLinks = Array.from(tocNav.querySelectorAll('[data-toc-link]'));
+      tocLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const targetId = link.getAttribute('data-toc-link');
+          const targetEl = targetId ? document.getElementById(targetId) : null;
+          if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (window.history && window.history.replaceState) {
+              window.history.replaceState(null, '', '#' + targetId);
+            }
+          }
+        });
+      });
+
+      if ('IntersectionObserver' in window) {
+        const sections = tocLinks
+          .map((l) => document.getElementById(l.getAttribute('data-toc-link')))
+          .filter(Boolean);
+        const setActiveToc = (activeId) => {
+          tocLinks.forEach((l) => {
+            const isMatch = l.getAttribute('data-toc-link') === activeId;
+            l.classList.toggle('bg-white', isMatch);
+            l.classList.toggle('text-[#1D58C8]', isMatch);
+            l.classList.toggle('ring-1', isMatch);
+            l.classList.toggle('ring-[#1D58C8]/40', isMatch);
+          });
+        };
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries.find((en) => en.isIntersecting);
+            if (visible && visible.target && visible.target.id) {
+              setActiveToc(visible.target.id);
+            }
+          },
+          { rootMargin: '-110px 0px -65% 0px', threshold: 0.01 }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+    }
+
+    const copyBtn = document.getElementById('blog-copy-link-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const url = window.location.href;
+        try {
+          await navigator.clipboard.writeText(url);
+          copyBtn.textContent = 'Link Copied!';
+          setTimeout(() => {
+            copyBtn.textContent = 'Copy Link';
+          }, 2000);
+        } catch (_) {
+          copyBtn.textContent = 'Copied';
+        }
+      });
+    }
+
     // Hero Proposal Form
     const heroForm = document.getElementById('hero-proposal-form');
     if (heroForm) {
@@ -3545,6 +3705,25 @@
     }
   }
 
+  let lastGtmTrackedUrl = null;
+
+  function trackGtmRouteChange(pathname) {
+    const currentUrl = window.location.pathname + window.location.search;
+    if (lastGtmTrackedUrl === null) {
+      lastGtmTrackedUrl = currentUrl;
+      return;
+    }
+    if (lastGtmTrackedUrl === currentUrl) return;
+    lastGtmTrackedUrl = currentUrl;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'virtual_page_view',
+      page_path: pathname,
+      page_location: window.location.href,
+      page_title: document.title,
+    });
+  }
+
   function renderApp() {
     const root = document.getElementById('root');
     if (!root) return;
@@ -3557,6 +3736,7 @@
     const pathname = validPaths.includes(rawPath) || isBlogDetail ? rawPath : '/';
 
     updateSEO(pathname);
+    trackGtmRouteChange(pathname);
 
     let pageContent = '';
     if (pathname === '/') pageContent = renderHomePage();
@@ -3597,6 +3777,14 @@
   }
 
   document.addEventListener('click', (e) => {
+    const gmbLink = e.target.closest('a[data-gmb-review]');
+    if (gmbLink) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'gmb_review_click',
+        page_path: getCurrentPath(),
+      });
+    }
     const link = e.target.closest('a[data-link]');
     if (link) {
       const href = link.getAttribute('href');

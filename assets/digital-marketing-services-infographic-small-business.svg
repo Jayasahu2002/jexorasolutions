@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="infographic1-title infographic1-desc">
+  <title id="infographic1-title">Core Digital Marketing Services for Small Businesses Infographic</title>
+  <desc id="infographic1-desc">Visual overview showing five connected pillars of digital marketing services for small businesses: SEO, Social Media Marketing, Google and Meta Ads, Website Design, and Email and WhatsApp Marketing.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E2A6E"/>
+      <stop offset="55%" stop-color="#143992"/>
+      <stop offset="100%" stop-color="#1D58C8"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D58C8"/>
+      <stop offset="100%" stop-color="#00B8FF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0E2A6E" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="60" y="44" width="330" height="28" rx="2" fill="#00B8FF" fill-opacity="0.18" stroke="#7DD8FF" stroke-opacity="0.5"/>
+  <text x="76" y="63" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD8FF" letter-spacing="2.2">JEXORA SOLUTIONS · GROWTH FRAMEWORK</text>
+  <text x="60" y="114" font-family="Roboto, Arial, sans-serif" font-size="34" font-weight="900" fill="#FFFFFF">Core Digital Marketing Services for Small Businesses</text>
+  <text x="60" y="144" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="400" fill="#D5E3F8">How five connected channels work together to drive visibility, qualified leads, and repeat customers.</text>
+
+  <!-- Connector Bar -->
+  <line x1="168" y1="486" x2="1032" y2="486" stroke="#00B8FF" stroke-width="3" stroke-dasharray="6 6"/>
+  <line x1="600" y1="486" x2="600" y2="520" stroke="#00B8FF" stroke-width="3"/>
+
+  <!-- 5 Service Cards -->
+  <!-- Card 1: SEO -->
+  <g transform="translate(60, 186)" filter="url(#cardShadow)">
+    <rect width="204" height="270" rx="4" fill="#FFFFFF"/>
+    <rect width="204" height="6" rx="2" fill="url(#accentGrad)"/>
+    <circle cx="44" cy="52" r="22" fill="#F2F7FF" stroke="#1D58C8" stroke-width="2"/>
+    <circle cx="42" cy="50" r="8" fill="none" stroke="#1D58C8" stroke-width="2.4"/>
+    <line x1="48" y1="56" x2="54" y2="62" stroke="#1D58C8" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="164" y="56" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="900" fill="#1D58C8" text-anchor="end">01</text>
+    <text x="22" y="108" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="900" fill="#0E2A6E">SEO &amp; Local SEO</text>
+    <text x="22" y="136" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">Rank higher on Google</text>
+    <text x="22" y="155" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">Search &amp; Maps for high-</text>
+    <text x="22" y="174" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">intent local queries.</text>
+    <rect x="22" y="212" width="160" height="34" rx="2" fill="#F2F7FF"/>
+    <text x="102" y="234" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D58C8" text-anchor="middle">ORGANIC DISCOVERY</text>
+  </g>
+
+  <!-- Card 2: Social Media -->
+  <g transform="translate(279, 186)" filter="url(#cardShadow)">
+    <rect width="204" height="270" rx="4" fill="#FFFFFF"/>
+    <rect width="204" height="6" rx="2" fill="url(#accentGrad)"/>
+    <circle cx="44" cy="52" r="22" fill="#F2F7FF" stroke="#1D58C8" stroke-width="2"/>
+    <path d="M35 52 L49 44 L49 60 Z" fill="none" stroke="#1D58C8" stroke-width="2.2" stroke-linejoin="round"/>
+    <line x1="53" y1="47" x2="56" y2="45" stroke="#00B8FF" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="53" y1="57" x2="56" y2="59" stroke="#00B8FF" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="164" y="56" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="900" fill="#1D58C8" text-anchor="end">02</text>
+    <text x="22" y="108" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="900" fill="#0E2A6E">Social Media</text>
+    <text x="22" y="136" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">Build trust with Reels,</text>
+    <text x="22" y="155" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">visual posts &amp; consistent</text>
+    <text x="22" y="174" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">audience engagement.</text>
+    <rect x="22" y="212" width="160" height="34" rx="2" fill="#F2F7FF"/>
+    <text x="102" y="234" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D58C8" text-anchor="middle">BRAND AUTHORITY</text>
+  </g>
+
+  <!-- Card 3: Google & Meta Ads -->
+  <g transform="translate(498, 186)" filter="url(#cardShadow)">
+    <rect width="204" height="270" rx="4" fill="#FFFFFF"/>
+    <rect width="204" height="6" rx="2" fill="url(#accentGrad)"/>
+    <circle cx="44" cy="52" r="22" fill="#F2F7FF" stroke="#1D58C8" stroke-width="2"/>
+    <circle cx="44" cy="52" r="10" fill="none" stroke="#1D58C8" stroke-width="2"/>
+    <circle cx="44" cy="52" r="4" fill="#00B8FF"/>
+    <text x="164" y="56" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="900" fill="#1D58C8" text-anchor="end">03</text>
+    <text x="22" y="108" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="900" fill="#0E2A6E">Google &amp; Meta Ads</text>
+    <text x="22" y="136" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">Reach ready-to-buy</text>
+    <text x="22" y="155" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">prospects immediately</text>
+    <text x="22" y="174" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">with measurable PPC.</text>
+    <rect x="22" y="212" width="160" height="34" rx="2" fill="#F2F7FF"/>
+    <text x="102" y="234" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D58C8" text-anchor="middle">TARGETED LEADS</text>
+  </g>
+
+  <!-- Card 4: Website Design -->
+  <g transform="translate(717, 186)" filter="url(#cardShadow)">
+    <rect width="204" height="270" rx="4" fill="#FFFFFF"/>
+    <rect width="204" height="6" rx="2" fill="url(#accentGrad)"/>
+    <circle cx="44" cy="52" r="22" fill="#F2F7FF" stroke="#1D58C8" stroke-width="2"/>
+    <rect x="33" y="43" width="22" height="17" rx="2" fill="none" stroke="#1D58C8" stroke-width="2.2"/>
+    <line x1="33" y1="49" x2="55" y2="49" stroke="#00B8FF" stroke-width="2"/>
+    <text x="164" y="56" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="900" fill="#1D58C8" text-anchor="end">04</text>
+    <text x="22" y="108" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="900" fill="#0E2A6E">Website Design</text>
+    <text x="22" y="136" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">Fast, mobile-friendly</text>
+    <text x="22" y="155" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">pages engineered to turn</text>
+    <text x="22" y="174" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">clicks into enquiries.</text>
+    <rect x="22" y="212" width="160" height="34" rx="2" fill="#F2F7FF"/>
+    <text x="102" y="234" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D58C8" text-anchor="middle">CONVERSION HUB</text>
+  </g>
+
+  <!-- Card 5: Email & WhatsApp -->
+  <g transform="translate(936, 186)" filter="url(#cardShadow)">
+    <rect width="204" height="270" rx="4" fill="#FFFFFF"/>
+    <rect width="204" height="6" rx="2" fill="url(#accentGrad)"/>
+    <circle cx="44" cy="52" r="22" fill="#F2F7FF" stroke="#1D58C8" stroke-width="2"/>
+    <rect x="33" y="44" width="22" height="16" rx="2" fill="none" stroke="#1D58C8" stroke-width="2.2"/>
+    <polyline points="34,46 44,53 54,46" fill="none" stroke="#00B8FF" stroke-width="2"/>
+    <text x="164" y="56" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="900" fill="#1D58C8" text-anchor="end">05</text>
+    <text x="22" y="108" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="900" fill="#0E2A6E">Email &amp; WhatsApp</text>
+    <text x="22" y="136" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">Automate follow-ups,</text>
+    <text x="22" y="155" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">share timely offers &amp;</text>
+    <text x="22" y="174" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4B638C">retain loyal customers.</text>
+    <rect x="22" y="212" width="160" height="34" rx="2" fill="#F2F7FF"/>
+    <text x="102" y="234" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D58C8" text-anchor="middle">CUSTOMER RETENTION</text>
+  </g>
+
+  <!-- Vertical Connectors to Bar -->
+  <g stroke="#00B8FF" stroke-width="2.5">
+    <line x1="162" y1="456" x2="162" y2="486"/>
+    <line x1="381" y1="456" x2="381" y2="486"/>
+    <line x1="600" y1="456" x2="600" y2="486"/>
+    <line x1="819" y1="456" x2="819" y2="486"/>
+    <line x1="1038" y1="456" x2="1038" y2="486"/>
+  </g>
+
+  <!-- Outcome Banner -->
+  <rect x="210" y="520" width="780" height="66" rx="4" fill="#FFFFFF" fill-opacity="0.12" stroke="#00B8FF" stroke-width="2"/>
+  <text x="600" y="550" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">UNIFIED SMALL BUSINESS GROWTH ENGINE</text>
+  <text x="600" y="572" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#D5E3F8" text-anchor="middle">Higher Search Visibility · Consistent Qualified Enquiries · Measurable Long-Term Customer Relationships</text>
+</svg>

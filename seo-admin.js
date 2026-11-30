@@ -177,14 +177,16 @@
           : post.excerpt;
       pages[route] = {
         label: `Blog: ${post.category}`,
-        title: `${shortTitle} | JEXORA`,
+        title: post.seoTitle || `${shortTitle} | JEXORA`,
         description: shortDesc,
-        keywords: `${post.category}, ${post.serviceLink}, JEXORA SOLUTIONS, Digital Marketing`,
+        keywords:
+          post.seoKeywords ||
+          `${post.category}, ${post.serviceLink}, JEXORA SOLUTIONS, Digital Marketing`,
         robots: 'index, follow',
         ogTitle: post.title,
         ogDescription: shortDesc,
         ogImage: `https://jexorasolutions.com${post.image}`,
-        priority: '0.75',
+        priority: post.richArticle ? '0.8' : '0.75',
         changefreq: 'monthly',
       };
     });
@@ -305,29 +307,44 @@
     const existing = document.getElementById('jexora-article-schema');
     if (existing) existing.remove();
     if (!pathname.startsWith('/blog/')) return;
+    if (document.getElementById('jexora-static-article-schema')) return;
     const slug = pathname.replace('/blog/', '');
     const post = (blogPostsRef || []).find((p) => p.slug === slug);
     if (!post) return;
     const baseUrl = (cfg.siteUrl || 'https://jexorasolutions.com').replace(/\/+$/, '');
     const schema = {
       '@context': 'https://schema.org',
-      '@type': 'BlogPosting',
-      headline: post.title,
-      description: post.excerpt,
-      image: `${baseUrl}${post.image}`,
-      author: {
-        '@type': post.author === 'Jigyasa Sahu' ? 'Person' : 'Organization',
-        name: post.author,
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: cfg.siteName || 'JEXORA SOLUTIONS',
-        logo: {
-          '@type': 'ImageObject',
-          url: `${baseUrl}/assets/jexora-logo.png`,
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${baseUrl}/blog` },
+            { '@type': 'ListItem', position: 3, name: post.title, item: `${baseUrl}${pathname}` },
+          ],
         },
-      },
-      mainEntityOfPage: `${baseUrl}${pathname}`,
+        {
+          '@type': 'BlogPosting',
+          headline: post.title,
+          description: post.excerpt,
+          image: `${baseUrl}${post.image}`,
+          datePublished: post.dateIso || '2026-11-29',
+          dateModified: post.dateIso || '2026-11-29',
+          author: {
+            '@type': post.author === 'Jigyasa Sahu' ? 'Person' : 'Organization',
+            name: post.author,
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: cfg.siteName || 'JEXORA SOLUTIONS',
+            logo: {
+              '@type': 'ImageObject',
+              url: `${baseUrl}/assets/jexora-logo.png`,
+            },
+          },
+          mainEntityOfPage: `${baseUrl}${pathname}`,
+        },
+      ],
     };
     const script = document.createElement('script');
     script.id = 'jexora-article-schema';

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="infographic2-title infographic2-desc">
+  <title id="infographic2-title">Small Business Lead Generation and Business Growth Funnel Infographic</title>
+  <desc id="infographic2-desc">Four-stage digital marketing lead generation and growth funnel for small businesses: Discovery, Engagement, Lead Conversion, and Retention.</desc>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F7FF"/>
+      <stop offset="100%" stop-color="#E4EFFD"/>
+    </linearGradient>
+    <linearGradient id="stage1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E2A6E"/>
+      <stop offset="100%" stop-color="#143992"/>
+    </linearGradient>
+    <linearGradient id="stage2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#143992"/>
+      <stop offset="100%" stop-color="#1D58C8"/>
+    </linearGradient>
+    <linearGradient id="stage3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D58C8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="stage4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#00B8FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgLight)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1D58C8"/>
+
+  <!-- Header -->
+  <text x="64" y="64" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#1D58C8" letter-spacing="2.2">JEXORA SOLUTIONS · LEAD GENERATION BLUEPRINT</text>
+  <text x="64" y="106" font-family="Roboto, Arial, sans-serif" font-size="34" font-weight="900" fill="#0E2A6E">How Digital Marketing Turns Online Discovery Into Customers</text>
+  <text x="64" y="136" font-family="Roboto, Arial, sans-serif" font-size="16" fill="#4B638C">A practical four-stage funnel connecting visibility, trust, lead capture, and repeat business.</text>
+
+  <!-- Funnel Left + Details Right -->
+  <!-- Stage 1 -->
+  <polygon points="64,176 584,176 544,264 104,264" fill="url(#stage1)"/>
+  <text x="324" y="216" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">STAGE 01</text>
+  <text x="324" y="242" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">ATTRACT &amp; DISCOVER</text>
+  <line x1="564" y1="220" x2="624" y2="220" stroke="#1D58C8" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="624" y="178" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+  <rect x="624" y="178" width="6" height="84" fill="#0E2A6E"/>
+  <text x="648" y="208" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">SEO, Local SEO, Google Ads &amp; Social Reach</text>
+  <text x="648" y="232" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Help prospective customers find your business via Google Search,</text>
+  <text x="648" y="250" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Google Business Profile, targeted search ads, and short-form video.</text>
+
+  <!-- Stage 2 -->
+  <polygon points="114,282 534,282 494,370 154,370" fill="url(#stage2)"/>
+  <text x="324" y="322" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">STAGE 02</text>
+  <text x="324" y="348" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">ENGAGE &amp; BUILD TRUST</text>
+  <line x1="514" y1="326" x2="624" y2="326" stroke="#1D58C8" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="624" y="284" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+  <rect x="624" y="284" width="6" height="84" fill="#1D58C8"/>
+  <text x="648" y="314" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">Website UX, Content Marketing &amp; Brand Design</text>
+  <text x="648" y="338" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Answer buyer questions clearly with fast mobile pages, helpful</text>
+  <text x="648" y="356" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">guides, consistent graphic design, and authentic customer reviews.</text>
+
+  <!-- Stage 3 -->
+  <polygon points="164,388 484,388 444,476 204,476" fill="url(#stage3)"/>
+  <text x="324" y="428" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#BAE6FD" text-anchor="middle" letter-spacing="1.6">STAGE 03</text>
+  <text x="324" y="454" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">CAPTURE LEADS</text>
+  <line x1="464" y1="432" x2="624" y2="432" stroke="#1D58C8" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="624" y="390" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+  <rect x="624" y="390" width="6" height="84" fill="#2563EB"/>
+  <text x="648" y="420" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">Landing Pages, Enquiry Forms &amp; WhatsApp Flows</text>
+  <text x="648" y="444" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Convert interested visitors into real enquiries through clear CTAs,</text>
+  <text x="648" y="462" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">click-to-call buttons, short forms, and instant WhatsApp chats.</text>
+
+  <!-- Stage 4 -->
+  <polygon points="214,494 434,494 410,580 238,580" fill="url(#stage4)"/>
+  <text x="324" y="532" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.6">STAGE 04</text>
+  <text x="324" y="558" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle">RETAIN &amp; GROW</text>
+  <line x1="422" y1="537" x2="624" y2="537" stroke="#00B8FF" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="624" y="496" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+  <rect x="624" y="496" width="6" height="84" fill="#00B8FF"/>
+  <text x="648" y="526" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">Email Marketing, WhatsApp Follow-Ups &amp; Analytics</text>
+  <text x="648" y="550" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Nurture enquiries into repeat clients while tracking Cost Per Lead,</text>
+  <text x="648" y="568" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">conversion rate, and ROAS to refine every campaign continuously.</text>
+</svg>
