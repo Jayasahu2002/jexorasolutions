@@ -2104,24 +2104,157 @@
     `;
   }
 
+  function renderGoogleReviewCards(reviewsList, isLiveGmb) {
+    const avatarColors = ['#1D58C8', '#0E2A6E', '#0284C7', '#143992', '#2563EB'];
+    return reviewsList
+      .map((rev, idx) => {
+        const bg = avatarColors[idx % avatarColors.length];
+        const rating = Math.min(5, Math.max(1, Number(rev.rating) || 5));
+        const avatarHtml = rev.photoUrl
+          ? `<img src="${escapeHtml(rev.photoUrl)}" alt="${escapeHtml(rev.name)}" referrerpolicy="no-referrer" loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-[#D5E3F8]" />`
+          : `<div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-extrabold text-sm border-2 border-[#D5E3F8]" style="background:${bg}">${escapeHtml(rev.initials || (rev.name || 'G').slice(0, 2).toUpperCase())}</div>`;
+
+        return `
+          <article class="bg-white border border-[#D5E3F8] hover:border-[#1D58C8] p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+            <div class="space-y-4">
+              <!-- Reviewer Profile + Name Header -->
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="relative shrink-0">
+                    ${avatarHtml}
+                    <span class="absolute -bottom-0.5 -right-0.5 w-5 h-5 rounded-full bg-white border border-[#D5E3F8] shadow-sm flex items-center justify-center" title="Google Business Profile">
+                      ${getSvgIcon('google', 'w-3 h-3')}
+                    </span>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="text-sm font-extrabold text-[#0E2A6E] truncate">${escapeHtml(rev.name)}</h3>
+                    <p class="text-[11px] font-medium text-[#4B638C] truncate">${escapeHtml(rev.subtitle || (isLiveGmb ? 'Verified Google Reviewer' : rev.role || 'Client Review'))}</p>
+                  </div>
+                </div>
+                ${
+                  isLiveGmb
+                    ? `<span class="shrink-0 text-[10px] font-bold uppercase tracking-[0.12em] bg-[#DCFCE7] text-[#15803D] border border-[#86EFAC] px-2 py-0.5">Google</span>`
+                    : `<span class="shrink-0 text-[10px] font-bold uppercase tracking-[0.12em] bg-[#F2F7FF] text-[#1D58C8] border border-[#D5E3F8] px-2 py-0.5">${escapeHtml(rev.service || 'Verified')}</span>`
+                }
+              </div>
+
+              <!-- Star Rating -->
+              <div class="flex items-center gap-1 text-[#F59E0B]" aria-label="${rating} out of 5 stars">
+                ${Array(rating).fill(getSvgIcon('star', 'w-4 h-4')).join('')}
+                ${rev.dateLabel ? `<span class="text-[11px] font-medium text-[#4B638C] ml-2">${escapeHtml(rev.dateLabel)}</span>` : ''}
+              </div>
+
+              <!-- Review Text -->
+              <p class="text-xs sm:text-sm text-[#334155] leading-relaxed">"${escapeHtml(rev.quote)}"</p>
+            </div>
+
+            <div class="pt-3 border-t border-[#EEF4FD] flex items-center justify-between text-[11px]">
+              <span class="font-semibold text-[#4B638C]">${isLiveGmb ? 'Posted on Google' : 'Client Feedback'}</span>
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="font-bold text-[#1D58C8] hover:text-[#0E2A6E] inline-flex items-center gap-1 transition-colors">
+                <span>View on GMB</span>
+                ${getSvgIcon('arrowRight', 'w-3 h-3')}
+              </a>
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  let cachedLiveGmbReviews = null;
+
+  async function loadLiveGoogleReviews() {
+    const grid = document.getElementById('jexora-google-reviews-grid');
+    if (!grid) return;
+    const cfg =
+      window.JexoraSEO && typeof window.JexoraSEO.getConfig === 'function'
+        ? window.JexoraSEO.getConfig()
+        : null;
+    const widgetId = cfg && cfg.tracking && cfg.tracking.featurableWidgetId
+      ? cfg.tracking.featurableWidgetId.trim()
+      : '';
+    if (!widgetId) return;
+
+    const badgeEl = document.getElementById('jexora-gmb-count-badge');
+    if (cachedLiveGmbReviews && cachedLiveGmbReviews.length) {
+      grid.innerHTML = renderGoogleReviewCards(cachedLiveGmbReviews, true);
+      if (badgeEl) badgeEl.textContent = `${cachedLiveGmbReviews.length} Live Google Reviews`;
+      return;
+    }
+
+    try {
+      const apiUrl = widgetId.startsWith('http')
+        ? widgetId
+        : `https://featurable.com/api/v1/widgets/${encodeURIComponent(widgetId)}`;
+      const res = await fetch(apiUrl);
+      if (!res.ok) return;
+      const data = await res.json();
+      const rawReviews = Array.isArray(data && data.reviews)
+        ? data.reviews
+        : Array.isArray(data && data.widget && data.widget.reviews)
+        ? data.widget.reviews
+        : [];
+      if (!rawReviews.length) return;
+
+      cachedLiveGmbReviews = rawReviews.map((r) => ({
+        name: (r.reviewer && r.reviewer.displayName) || r.author_name || 'Google Reviewer',
+        photoUrl: (r.reviewer && r.reviewer.profilePhotoUrl) || r.profile_photo_url || '',
+        rating:
+          typeof r.starRating === 'number'
+            ? r.starRating
+            : r.starRating === 'FOUR'
+            ? 4
+            : r.starRating === 'THREE'
+            ? 3
+            : r.starRating === 'TWO'
+            ? 2
+            : r.starRating === 'ONE'
+            ? 1
+            : Number(r.rating) || 5,
+        quote: r.comment || r.text || 'Rated 5 stars on Google Business Profile.',
+        subtitle: 'Verified Google Reviewer',
+        dateLabel: r.createTime
+          ? new Date(r.createTime).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })
+          : '',
+      }));
+
+      const liveGrid = document.getElementById('jexora-google-reviews-grid');
+      if (liveGrid) {
+        liveGrid.innerHTML = renderGoogleReviewCards(cachedLiveGmbReviews, true);
+      }
+      if (badgeEl) badgeEl.textContent = `${cachedLiveGmbReviews.length} Live Google Reviews`;
+    } catch (_) {}
+  }
+
   function renderGoogleReviewSection() {
+    const initialList = cachedLiveGmbReviews && cachedLiveGmbReviews.length
+      ? cachedLiveGmbReviews
+      : CLIENT_FEEDBACKS;
+    const isLive = !!(cachedLiveGmbReviews && cachedLiveGmbReviews.length);
+
     return `
-      <section aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-14 sm:py-16 border-t border-[#D5E3F8]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-lg p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+      <section id="google-reviews" aria-label="Google Business Profile Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-16 sm:py-20 border-t border-[#D5E3F8]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <!-- Top GMB Summary & Review CTA Header -->
+          <div class="bg-white border border-[#D5E3F8] border-t-4 border-t-[#1D58C8] shadow-lg p-7 sm:p-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div class="space-y-3 max-w-2xl">
-              <div class="inline-flex items-center gap-2.5 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
-                ${getSvgIcon('google', 'w-4 h-4')}
-                <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Business Profile</span>
-                <span class="inline-flex items-center gap-0.5 text-[#F59E0B] pl-1" aria-label="5 Stars">
-                  ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
+              <div class="flex flex-wrap items-center gap-2.5">
+                <div class="inline-flex items-center gap-2 bg-[#F2F7FF] border border-[#D5E3F8] px-3.5 py-1.5">
+                  ${getSvgIcon('google', 'w-4 h-4')}
+                  <span class="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0E2A6E]">Google Business Profile</span>
+                  <span class="inline-flex items-center gap-0.5 text-[#F59E0B] pl-1" aria-label="5 Stars">
+                    ${Array(5).fill(getSvgIcon('star', 'w-3.5 h-3.5')).join('')}
+                  </span>
+                </div>
+                <span id="jexora-gmb-count-badge" class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#1D58C8] bg-[#EEF4FD] border border-[#D5E3F8] px-3 py-1.5">
+                  ${isLive ? `${initialList.length} Live Google Reviews` : `${initialList.length} Client Reviews`}
                 </span>
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0E2A6E] leading-tight">
-                Share Your Experience With JEXORA SOLUTIONS on Google
+                What Clients Say About JEXORA SOLUTIONS
               </h2>
               <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
-                Have you worked with our team? Post your rating and review directly on our official Google Business Profile — every review submitted on Google appears live on our GMB listing and helps businesses worldwide discover us.
+                Read verified feedback from our clients or share your experience directly on our official Google Business Profile — every review submitted on Google appears live on our GMB listing.
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-3 shrink-0">
@@ -2131,10 +2264,15 @@
                 ${getSvgIcon('chevronRight', 'w-4 h-4')}
               </a>
               <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 border border-[#1D58C8]/35 hover:border-[#1D58C8] bg-[#F2F7FF] hover:bg-white text-[#0E2A6E] hover:text-[#1D58C8] text-xs font-extrabold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors">
-                <span>VIEW ON GOOGLE</span>
+                <span>VIEW ALL ON GOOGLE</span>
                 ${getSvgIcon('arrowRight', 'w-3.5 h-3.5')}
               </a>
             </div>
+          </div>
+
+          <!-- All Reviews Grid (Reviewer Profile Avatar + Name + Stars + Review) -->
+          <div id="jexora-google-reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${renderGoogleReviewCards(initialList, isLive)}
           </div>
         </div>
       </section>
@@ -2955,14 +3093,14 @@
             </a>
           </div>
 
-          <!-- Row 2: 4-Column Structured Footer Grid -->
-          <div class="py-12 border-b border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 items-start">
+          <!-- Row 2: 5-Column Structured Footer Grid With Google Map -->
+          <div class="py-12 border-b border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 items-start">
             <!-- Column 1: Brand Info & Direct Contact -->
-            <div class="lg:col-span-4 space-y-5">
+            <div class="lg:col-span-3 space-y-5">
               <a href="/" data-link class="inline-block focus:outline-none">
                 ${getLogoMarkup('footer')}
               </a>
-              <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed max-w-sm">
+              <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed">
                 Worldwide digital marketing agency helping startups, SMEs and growing brands build a strong online presence, reach more customers, and scale with measurable results.
               </p>
 
@@ -2973,7 +3111,7 @@
                 </a>
                 <a href="mailto:solutionsjexora@gmail.com" class="flex items-center gap-3 text-white/85 hover:text-[#7DD8FF] transition-colors">
                   <span class="text-[#7DD8FF] shrink-0">${getSvgIcon('mail', 'w-4 h-4')}</span>
-                  <span>solutionsjexora@gmail.com</span>
+                  <span class="break-all">solutionsjexora@gmail.com</span>
                 </a>
                 <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="flex items-center gap-3 text-white/90 hover:text-[#FBBF24] transition-colors">
                   <span class="w-4 h-4 rounded-full bg-white flex items-center justify-center p-0.5 shrink-0">${getSvgIcon('google', 'w-3 h-3')}</span>
@@ -3004,7 +3142,7 @@
             </div>
 
             <!-- Column 3: SERVICES -->
-            <div class="lg:col-span-3 space-y-4">
+            <div class="lg:col-span-2 space-y-4">
               <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7DD8FF]">SERVICES</h3>
               <ul class="space-y-2.5 text-xs sm:text-[13px] text-white/80">
                 ${SERVICES_DATA.map(
@@ -3015,7 +3153,7 @@
             </div>
 
             <!-- Column 4: INDUSTRIES -->
-            <div class="lg:col-span-3 space-y-4">
+            <div class="lg:col-span-2 space-y-4">
               <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7DD8FF]">INDUSTRIES</h3>
               <ul class="space-y-2.5 text-xs sm:text-[13px] text-white/80">
                 ${INDUSTRIES_DATA.map(
@@ -3023,6 +3161,27 @@
                     `<li><a href="/industries#${ind.id}" data-link class="hover:text-white transition-colors leading-snug block">${ind.title}</a></li>`
                 ).join('')}
               </ul>
+            </div>
+
+            <!-- Column 5: FIND US (Google Business Profile Map) -->
+            <div class="lg:col-span-3 space-y-4">
+              <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7DD8FF]">FIND US ON GOOGLE</h3>
+              <div class="overflow-hidden border border-white/25 bg-[#0E2A6E] shadow-lg">
+                <iframe
+                  title="JEXORA SOLUTIONS Google Business Profile Map"
+                  src="https://maps.google.com/maps?q=JEXORA%20SOLUTIONS&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="168"
+                  style="border:0; display:block;"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+              <a href="${SOCIAL_LINKS.gmb}" target="_blank" rel="noopener noreferrer" data-gmb-review class="inline-flex items-center gap-2 text-xs font-bold text-[#7DD8FF] hover:text-white transition-colors">
+                ${getSvgIcon('mapPin', 'w-3.5 h-3.5 shrink-0')}
+                <span>Open Google Business Profile &amp; Reviews</span>
+                ${getSvgIcon('arrowRight', 'w-3.5 h-3.5 shrink-0')}
+              </a>
             </div>
           </div>
 
@@ -3766,6 +3925,7 @@
     attachEvents();
     startHeroTimer();
     updateScrollUI();
+    loadLiveGoogleReviews();
 
     if (window.location.hash) {
       const id = window.location.hash.replace('#', '');

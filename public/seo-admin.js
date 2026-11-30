@@ -200,6 +200,7 @@
         ga4MeasurementId: '',
         gtmContainerId: '',
         metaPixelId: '',
+        featurableWidgetId: '',
       },
       robotsRules:
         'User-agent: *\nAllow: /\nDisallow: /seo-admin\n\nSitemap: https://jexorasolutions.com/sitemap.xml',
@@ -987,6 +988,14 @@
               </div>
             </div>
 
+            <div>
+              <label for="seo-featurable-id" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-[#0E2A6E] mb-1.5">Live Google Reviews Auto-Sync ID (Featurable Free Widget ID)</label>
+              <div class="ds-field-wrap">
+                <input id="seo-featurable-id" name="featurableWidgetId" type="text" placeholder="Paste your free Featurable Widget ID to auto-sync all live GMB reviews" value="${esc(cfg.tracking.featurableWidgetId || '')}" class="ds-proposal-input" />
+              </div>
+              <p class="text-[11px] text-[#4B638C] mt-1">Connect your Google Business Profile at <strong>featurable.com</strong> (free), paste the Widget ID here, and every new GMB review automatically displays with the reviewer's Google profile photo and name.</p>
+            </div>
+
             <div class="pt-2">
               <button type="submit" class="ds-btn-gradient px-6 py-3">
                 <span>SAVE TRACKING SETTINGS</span>
@@ -1379,6 +1388,9 @@
         cfg.tracking.googleSiteVerification = trackForm.googleSiteVerification.value.trim();
         cfg.tracking.ga4MeasurementId = trackForm.ga4MeasurementId.value.trim();
         cfg.tracking.metaPixelId = trackForm.metaPixelId.value.trim();
+        cfg.tracking.featurableWidgetId = trackForm.featurableWidgetId
+          ? trackForm.featurableWidgetId.value.trim()
+          : '';
         cfg.robotsRules = `User-agent: *\nAllow: /\nDisallow: /seo-admin\n\nSitemap: ${cfg.siteUrl}/sitemap.xml`;
         injectTracking(cfg);
 

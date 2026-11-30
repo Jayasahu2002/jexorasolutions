@@ -6,7 +6,8 @@
     "googleSiteVerification": "",
     "ga4MeasurementId": "",
     "gtmContainerId": "",
-    "metaPixelId": ""
+    "metaPixelId": "",
+    "featurableWidgetId": ""
   },
   "robotsRules": "User-agent: *\nAllow: /\nDisallow: /seo-admin\n\nSitemap: https://jexorasolutions.com/sitemap.xml",
   "pages": {
