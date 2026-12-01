@@ -343,7 +343,7 @@
 
         <!-- Image 2: Infographic -->
         <figure class="my-6 border border-[#D5E3F8] bg-white shadow-md overflow-hidden">
-          <img src="/assets/digital-marketing-services-infographic-small-business.svg" alt="Infographic showing core digital marketing services for small businesses including SEO, social media, Google Ads, website design, and email marketing" width="1200" height="630" loading="lazy" decoding="async" class="w-full h-auto block" />
+          <img src="/assets/digital-marketing-services-infographic-small-business.svg?v=20261201c" alt="Infographic showing core digital marketing services for small businesses including SEO, social media, Google Ads, website design, and email marketing" width="1200" height="720" loading="lazy" decoding="async" class="w-full h-auto block" />
           <figcaption class="px-4 py-3 text-xs text-[#4B638C] bg-[#F2F7FF] border-t border-[#D5E3F8]">
             How core small business digital marketing services connect to drive discovery, trust, qualified enquiries, and customer retention.
           </figcaption>
@@ -428,7 +428,7 @@
             } else if (svc.num === '8') {
               extraImg = `
                 <figure class="my-5 border border-[#D5E3F8] bg-white shadow-sm overflow-hidden">
-                  <img src="/assets/small-business-lead-generation-growth-funnel.svg" alt="Lead generation and business growth funnel infographic showing discovery, engagement, lead capture, and customer retention" width="1200" height="630" loading="lazy" decoding="async" class="w-full h-auto block" />
+                  <img src="/assets/small-business-lead-generation-growth-funnel.svg?v=20261201c" alt="Lead generation and business growth funnel infographic showing discovery, engagement, lead capture, and customer retention" width="1200" height="680" loading="lazy" decoding="async" class="w-full h-auto block" />
                   <figcaption class="px-4 py-2.5 text-xs text-[#4B638C] bg-[#F2F7FF] border-t border-[#D5E3F8]">
                     A structured lead generation funnel connects traffic sources directly to enquiry capture and long-term customer retention.
                   </figcaption>

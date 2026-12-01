@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="infographic2-title infographic2-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="infographic2-title infographic2-desc">
   <title id="infographic2-title">Small Business Lead Generation and Business Growth Funnel Infographic</title>
-  <desc id="infographic2-desc">Four-stage digital marketing lead generation and growth funnel for small businesses: Discovery, Engagement, Lead Conversion, and Retention.</desc>
+  <desc id="infographic2-desc">Four-stage digital marketing lead generation funnel for small businesses: Attract and Discover, Engage and Build Trust, Capture Leads, and Retain and Grow.</desc>
   <defs>
     <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F2F7FF"/>
@@ -22,59 +22,73 @@
       <stop offset="0%" stop-color="#0284C7"/>
       <stop offset="100%" stop-color="#00B8FF"/>
     </linearGradient>
+    <filter id="boxShadow" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0E2A6E" flood-opacity="0.1"/>
+    </filter>
   </defs>
 
   <!-- Background -->
-  <rect width="1200" height="630" fill="url(#bgLight)"/>
+  <rect width="1200" height="680" fill="url(#bgLight)"/>
   <rect x="0" y="0" width="1200" height="8" fill="#1D58C8"/>
 
   <!-- Header -->
-  <text x="64" y="64" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#1D58C8" letter-spacing="2.2">JEXORA SOLUTIONS · LEAD GENERATION BLUEPRINT</text>
-  <text x="64" y="106" font-family="Roboto, Arial, sans-serif" font-size="34" font-weight="900" fill="#0E2A6E">How Digital Marketing Turns Online Discovery Into Customers</text>
-  <text x="64" y="136" font-family="Roboto, Arial, sans-serif" font-size="16" fill="#4B638C">A practical four-stage funnel connecting visibility, trust, lead capture, and repeat business.</text>
+  <text x="56" y="56" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1D58C8" letter-spacing="2">JEXORA SOLUTIONS · LEAD GENERATION BLUEPRINT</text>
+  <text x="56" y="96" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#0E2A6E">How Digital Marketing Turns Online Discovery Into Customers</text>
+  <text x="56" y="126" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#4B638C">A clear four-stage funnel connecting visibility, trust, lead capture, and repeat business.</text>
 
-  <!-- Funnel Left + Details Right -->
-  <!-- Stage 1 -->
-  <polygon points="64,176 584,176 544,264 104,264" fill="url(#stage1)"/>
-  <text x="324" y="216" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">STAGE 01</text>
-  <text x="324" y="242" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">ATTRACT &amp; DISCOVER</text>
-  <line x1="564" y1="220" x2="624" y2="220" stroke="#1D58C8" stroke-width="2" stroke-dasharray="4 4"/>
-  <rect x="624" y="178" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
-  <rect x="624" y="178" width="6" height="84" fill="#0E2A6E"/>
-  <text x="648" y="208" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">SEO, Local SEO, Google Ads &amp; Social Reach</text>
-  <text x="648" y="232" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Help prospective customers find your business via Google Search,</text>
-  <text x="648" y="250" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Google Business Profile, targeted search ads, and short-form video.</text>
+  <!-- STAGE 1 -->
+  <polygon points="56,162 496,162 470,258 82,258" fill="url(#stage1)"/>
+  <text x="276" y="200" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">STAGE 01</text>
+  <text x="276" y="228" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">ATTRACT &amp; DISCOVER</text>
+  <line x1="484" y1="210" x2="544" y2="210" stroke="#1D58C8" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="544" cy="210" r="4" fill="#1D58C8"/>
+  <g filter="url(#boxShadow)">
+    <rect x="544" y="164" width="600" height="92" rx="6" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect x="544" y="164" width="6" height="92" rx="3" fill="#0E2A6E"/>
+    <text x="570" y="196" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#0E2A6E">SEO, Local SEO, Google Ads &amp; Social Reach</text>
+    <text x="570" y="220" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Help prospective buyers discover your business on Google Search,</text>
+    <text x="570" y="240" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Google Business Profile, targeted search ads, and short-form video.</text>
+  </g>
 
-  <!-- Stage 2 -->
-  <polygon points="114,282 534,282 494,370 154,370" fill="url(#stage2)"/>
-  <text x="324" y="322" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">STAGE 02</text>
-  <text x="324" y="348" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">ENGAGE &amp; BUILD TRUST</text>
-  <line x1="514" y1="326" x2="624" y2="326" stroke="#1D58C8" stroke-width="2" stroke-dasharray="4 4"/>
-  <rect x="624" y="284" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
-  <rect x="624" y="284" width="6" height="84" fill="#1D58C8"/>
-  <text x="648" y="314" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">Website UX, Content Marketing &amp; Brand Design</text>
-  <text x="648" y="338" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Answer buyer questions clearly with fast mobile pages, helpful</text>
-  <text x="648" y="356" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">guides, consistent graphic design, and authentic customer reviews.</text>
+  <!-- STAGE 2 -->
+  <polygon points="86,280 466,280 440,376 112,376" fill="url(#stage2)"/>
+  <text x="276" y="318" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">STAGE 02</text>
+  <text x="276" y="346" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">ENGAGE &amp; BUILD TRUST</text>
+  <line x1="454" y1="328" x2="544" y2="328" stroke="#1D58C8" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="544" cy="328" r="4" fill="#1D58C8"/>
+  <g filter="url(#boxShadow)">
+    <rect x="544" y="282" width="600" height="92" rx="6" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect x="544" y="282" width="6" height="92" rx="3" fill="#1D58C8"/>
+    <text x="570" y="314" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#0E2A6E">Website UX, Content Marketing &amp; Brand Design</text>
+    <text x="570" y="338" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Answer customer questions clearly with fast mobile pages, helpful</text>
+    <text x="570" y="358" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">guides, consistent visual branding, and verified customer reviews.</text>
+  </g>
 
-  <!-- Stage 3 -->
-  <polygon points="164,388 484,388 444,476 204,476" fill="url(#stage3)"/>
-  <text x="324" y="428" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#BAE6FD" text-anchor="middle" letter-spacing="1.6">STAGE 03</text>
-  <text x="324" y="454" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">CAPTURE LEADS</text>
-  <line x1="464" y1="432" x2="624" y2="432" stroke="#1D58C8" stroke-width="2" stroke-dasharray="4 4"/>
-  <rect x="624" y="390" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
-  <rect x="624" y="390" width="6" height="84" fill="#2563EB"/>
-  <text x="648" y="420" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">Landing Pages, Enquiry Forms &amp; WhatsApp Flows</text>
-  <text x="648" y="444" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Convert interested visitors into real enquiries through clear CTAs,</text>
-  <text x="648" y="462" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">click-to-call buttons, short forms, and instant WhatsApp chats.</text>
+  <!-- STAGE 3 -->
+  <polygon points="116,398 436,398 410,494 142,494" fill="url(#stage3)"/>
+  <text x="276" y="436" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#BAE6FD" text-anchor="middle" letter-spacing="1.6">STAGE 03</text>
+  <text x="276" y="464" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">CAPTURE LEADS</text>
+  <line x1="424" y1="446" x2="544" y2="446" stroke="#1D58C8" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="544" cy="446" r="4" fill="#2563EB"/>
+  <g filter="url(#boxShadow)">
+    <rect x="544" y="400" width="600" height="92" rx="6" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect x="544" y="400" width="6" height="92" rx="3" fill="#2563EB"/>
+    <text x="570" y="432" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#0E2A6E">Landing Pages, Enquiry Forms &amp; WhatsApp Flows</text>
+    <text x="570" y="456" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Convert visitors into qualified leads through focused offers, short</text>
+    <text x="570" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">enquiry forms, click-to-call buttons, and instant WhatsApp chats.</text>
+  </g>
 
-  <!-- Stage 4 -->
-  <polygon points="214,494 434,494 410,580 238,580" fill="url(#stage4)"/>
-  <text x="324" y="532" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.6">STAGE 04</text>
-  <text x="324" y="558" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle">RETAIN &amp; GROW</text>
-  <line x1="422" y1="537" x2="624" y2="537" stroke="#00B8FF" stroke-width="2" stroke-dasharray="4 4"/>
-  <rect x="624" y="496" width="512" height="84" rx="4" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
-  <rect x="624" y="496" width="6" height="84" fill="#00B8FF"/>
-  <text x="648" y="526" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="900" fill="#0E2A6E">Email Marketing, WhatsApp Follow-Ups &amp; Analytics</text>
-  <text x="648" y="550" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">Nurture enquiries into repeat clients while tracking Cost Per Lead,</text>
-  <text x="648" y="568" font-family="Roboto, Arial, sans-serif" font-size="13.5" fill="#4B638C">conversion rate, and ROAS to refine every campaign continuously.</text>
+  <!-- STAGE 4 -->
+  <polygon points="146,516 406,516 384,612 168,612" fill="url(#stage4)"/>
+  <text x="276" y="554" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#E0F2FE" text-anchor="middle" letter-spacing="1.6">STAGE 04</text>
+  <text x="276" y="582" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">RETAIN &amp; GROW</text>
+  <line x1="395" y1="564" x2="544" y2="564" stroke="#00B8FF" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="544" cy="564" r="4" fill="#00B8FF"/>
+  <g filter="url(#boxShadow)">
+    <rect x="544" y="518" width="600" height="92" rx="6" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect x="544" y="518" width="6" height="92" rx="3" fill="#00B8FF"/>
+    <text x="570" y="550" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#0E2A6E">Email Marketing, WhatsApp Follow-Ups &amp; Analytics</text>
+    <text x="570" y="574" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Nurture enquiries into repeat clients while tracking Cost Per Lead,</text>
+    <text x="570" y="594" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">conversion rate, and ROAS to optimize every campaign steadily.</text>
+  </g>
 </svg>
