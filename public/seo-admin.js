@@ -94,13 +94,13 @@
         label: 'Industries We Serve',
         title: 'Industries We Serve | JEXORA SOLUTIONS Agency',
         description:
-          'Tailored marketing playbooks for Astrology, Restaurants, Hotels, Travel, Real Estate, Salons, Yoga & Wellness, and Fashion brands worldwide.',
+          'Tailored digital marketing playbooks for Yoga & Wellness studios, Astrology & Spirituality brands, and Travel & Tourism businesses worldwide.',
         keywords:
-          'Hospitality Digital Marketing, Restaurant Local SEO, Hotel Direct Booking Ads, Real Estate Lead Generation, Astrology Marketing, Salon Marketing, Fashion D2C Ads',
+          'Yoga and Wellness Digital Marketing, Astrology Marketing Agency, Spirituality Brand Marketing, Travel and Tourism Digital Marketing, Retreat Marketing, Tour Package Lead Generation',
         robots: 'index, follow',
-        ogTitle: 'Industries We Serve | JEXORA SOLUTIONS',
+        ogTitle: 'Industries We Serve — Yoga, Astrology & Travel | JEXORA SOLUTIONS',
         ogDescription:
-          'Tailored channels, creative direction and lead funnels built around how customers choose businesses in your sector.',
+          'Specialized digital marketing strategies for Yoga & Wellness, Astrology & Spirituality, and Travel & Tourism brands worldwide.',
         ogImage: 'https://jexorasolutions.com/og-cover.jpg',
         priority: '0.8',
         changefreq: 'monthly',

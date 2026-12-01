@@ -374,6 +374,17 @@
 
   const INDUSTRIES_DATA = [
     {
+      id: 'yoga-wellness',
+      title: 'Yoga & Wellness',
+      focusTag: 'Classes & Retreats',
+      iconName: 'heart',
+      description:
+        'Calm, cohesive brand storytelling, international search visibility and enquiry funnels for yoga studios, wellness coaches and retreats.',
+      channels: ['Global SEO & AEO', 'Retreat Landing Pages', 'Community Social Content'],
+      image: '/assets/ind-yoga.jpg',
+      alt: 'Yoga & Wellness studio and retreat digital marketing by JEXORA SOLUTIONS',
+    },
+    {
       id: 'astrology-spirituality',
       title: 'Astrology & Spirituality',
       focusTag: 'Consultation Funnels',
@@ -385,28 +396,6 @@
       alt: 'Astrology & Spirituality digital marketing services by JEXORA SOLUTIONS',
     },
     {
-      id: 'restaurants-cafes',
-      title: 'Restaurants & Cafés',
-      focusTag: 'Local SEO & Footfall',
-      iconName: 'utensils',
-      description:
-        'Local search dominance, mouth-watering reels and hyper-local promotions engineered to fill more tables every week.',
-      channels: ['Local SEO & Maps', 'Food Reels & Graphics', 'Hyper-Local Meta Ads'],
-      image: '/assets/ind-restaurants.jpg',
-      alt: 'Restaurants & Cafés marketing and local SEO by JEXORA SOLUTIONS',
-    },
-    {
-      id: 'hotels-resorts',
-      title: 'Hotels & Resorts',
-      focusTag: 'Direct Bookings',
-      iconName: 'building',
-      description:
-        'High-intent search visibility, experiential visuals and performance campaigns that reduce OTA dependence and grow direct bookings.',
-      channels: ['Google Search Ads', 'Destination Video Reels', 'Direct Booking Pages'],
-      image: '/assets/ind-hotels.jpg',
-      alt: 'Hotels & Resorts digital marketing and direct booking campaigns',
-    },
-    {
       id: 'travel-tourism',
       title: 'Travel & Tourism',
       focusTag: 'Tour Package Leads',
@@ -415,51 +404,7 @@
         'Inspiring destination storytelling, targeted paid campaigns and streamlined enquiry funnels for high-value tour packages.',
       channels: ['Package Landing Pages', 'Meta & WhatsApp Leads', 'Seasonal SEO'],
       image: '/assets/ind-travel.jpg',
-      alt: 'Travel & Tourism marketing and tour enquiry funnels',
-    },
-    {
-      id: 'real-estate',
-      title: 'Real Estate',
-      focusTag: 'Buyer Lead Gen',
-      iconName: 'home',
-      description:
-        'Property launch marketing, high-converting project landing pages and qualified buyer & investor lead generation.',
-      channels: ['Google & Meta Lead Gen', 'Project Microsites', 'Walkthrough Reels'],
-      image: '/assets/ind-realestate.jpg',
-      alt: 'Real Estate property marketing and lead generation',
-    },
-    {
-      id: 'salons-beauty',
-      title: 'Salons & Beauty',
-      focusTag: 'Appointment Growth',
-      iconName: 'scissors',
-      description:
-        'Local visibility, transformation reels and irresistible seasonal offer creatives focused directly on booked appointments.',
-      channels: ['Instagram Reels', 'Click-to-WhatsApp Ads', 'Local Discovery SEO'],
-      image: '/assets/ind-salons.jpg',
-      alt: 'Salons & Beauty marketing and appointment generation',
-    },
-    {
-      id: 'yoga-wellness',
-      title: 'Yoga & Wellness',
-      focusTag: 'Classes & Retreats',
-      iconName: 'heart',
-      description:
-        'Calm, cohesive brand storytelling, international search visibility and enquiry funnels for studios, coaches and retreats.',
-      channels: ['Global SEO & AEO', 'Retreat Landing Pages', 'Community Social Content'],
-      image: '/assets/ind-yoga.jpg',
-      alt: 'Yoga & Wellness studio and retreat marketing',
-    },
-    {
-      id: 'fashion-clothing',
-      title: 'Fashion & Clothing',
-      focusTag: 'D2C & Retail Sales',
-      iconName: 'bag',
-      description:
-        'Editorial visuals, graphic creatives, influencer-ready reels and conversion-focused paid campaigns that scale online sales.',
-      channels: ['Meta & Shopping Ads', 'Graphic & Social Design', 'Lookbook Reels'],
-      image: '/assets/ind-fashion.jpg',
-      alt: 'Fashion & Clothing e-commerce and retail marketing',
+      alt: 'Travel & Tourism marketing and tour enquiry funnels by JEXORA SOLUTIONS',
     },
   ];
 
@@ -888,7 +833,7 @@
     },
     {
       q: 'Which industries does JEXORA SOLUTIONS specialize in?',
-      a: 'We have proven playbooks across 8 key sectors — Astrology & Spirituality, Restaurants & Cafés, Hotels & Resorts, Travel & Tourism, Real Estate, Salons & Beauty, Yoga & Wellness, and Fashion & Clothing — and we also build custom growth roadmaps for startups, SMEs, and service niches.',
+      a: 'We specialize in dedicated digital marketing playbooks for 3 core industries — Yoga & Wellness, Astrology & Spirituality, and Travel & Tourism — helping studios, spiritual advisors, retreats, and travel brands attract qualified enquiries worldwide.',
     },
     {
       q: 'How do I get started with a free strategy consultation?',
@@ -1013,8 +958,8 @@
       },
       '/industries': {
         title:
-          'Industries We Serve | JEXORA SOLUTIONS — Marketing Adapted to Your Industry',
-        desc: 'We shape channels, messaging and creative around how your customers actually discover and choose businesses like yours across 8 key industries.',
+          'Industries We Serve | JEXORA SOLUTIONS — Yoga, Astrology & Travel Marketing',
+        desc: 'Tailored digital marketing playbooks for Yoga & Wellness studios, Astrology & Spirituality brands, and Travel & Tourism businesses worldwide.',
       },
       '/blog': {
         title:
@@ -2438,7 +2383,7 @@
                 <p class="ds-eyebrow-dark">ONLINE MARKETING SERVICES · WORLDWIDE DELIVERY</p>
                 <h2 class="text-xl sm:text-2xl font-extrabold text-[#0E2A6E]">Need Tailored Digital Marketing Solutions for Your Industry?</h2>
                 <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">
-                  Explore how our full-service digital marketing capabilities adapt across <a href="/industries" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">8 specialized industries</a>, browse common questions on our <a href="/faq" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">Services FAQ</a>, learn more <a href="/about" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">about JEXORA SOLUTIONS</a>, or read actionable playbooks on our <a href="/blog" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">Digital Marketing Blog</a>.
+                  Explore how our full-service digital marketing capabilities adapt across <a href="/industries" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">Yoga &amp; Wellness, Astrology &amp; Spirituality, and Travel &amp; Tourism</a>, browse common questions on our <a href="/faq" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">Services FAQ</a>, learn more <a href="/about" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">about JEXORA SOLUTIONS</a>, or read actionable playbooks on our <a href="/blog" data-link class="font-bold text-[#1D58C8] underline underline-offset-2 hover:text-[#0E2A6E]">Digital Marketing Blog</a>.
                 </p>
               </div>
               <a href="/contact" data-link class="ds-btn-gradient px-6 py-3.5 shrink-0">
@@ -2472,10 +2417,10 @@
                 ${renderIndustryCarouselContent(activeIndustryIdx)}
               </div>
 
-              <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 ${INDUSTRIES_DATA.map(
                   (ind, i) => `
-                  <button type="button" data-ind-idx="${i}" class="p-3 text-left border transition-all ${
+                  <button type="button" data-ind-idx="${i}" class="p-4 text-left border transition-all ${
                     i === activeIndustryIdx
                       ? 'border-[#00B8FF] bg-[#0E2A6E] text-white shadow-lg ring-1 ring-[#00B8FF]'
                       : 'bg-white border-[#D5E3F8] text-[#0E2A6E] hover:border-[#1D58C8]'
@@ -2483,14 +2428,14 @@
                     <span class="block text-[10px] font-bold tracking-[0.16em] ${
                       i === activeIndustryIdx ? 'text-[#00B8FF]' : 'text-[#1D58C8]'
                     }">0${i + 1}</span>
-                    <span class="block text-[11px] font-bold mt-0.5 leading-snug">${ind.title}</span>
+                    <span class="block text-sm font-bold mt-0.5 leading-snug">${ind.title}</span>
                   </button>
                 `
                 ).join('')}
               </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
               ${INDUSTRIES_DATA.map(
                 (ind) => `
                 <article id="${ind.id}" class="bg-white border border-[#D5E3F8] hover:border-[#00B8FF] shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group overflow-hidden">
