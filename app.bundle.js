@@ -2150,79 +2150,61 @@
       .join('');
   }
 
-  const DEFAULT_FEATURABLE_WIDGET_ID = '152a8ea5-09ac-4859-bc0e-4baf8dccc734';
-
-  function getActiveFeaturableWidgetId() {
-    const cfg =
-      window.JexoraSEO && typeof window.JexoraSEO.getConfig === 'function'
-        ? window.JexoraSEO.getConfig()
-        : null;
-    const raw =
-      cfg && cfg.tracking && cfg.tracking.featurableWidgetId
-        ? cfg.tracking.featurableWidgetId.trim()
-        : '';
-    return raw || DEFAULT_FEATURABLE_WIDGET_ID;
-  }
+  const ELFSIGHT_WIDGET_ID = '2578ec14-0510-48b6-aff4-4eed92b99a06';
 
   function loadLiveGoogleReviews() {
     refreshGoogleReviewTimestamps();
     if (reviewTimeInterval) clearInterval(reviewTimeInterval);
     reviewTimeInterval = setInterval(refreshGoogleReviewTimestamps, 60000);
 
-    const widgetId = getActiveFeaturableWidgetId();
-    if (!widgetId) return;
-    const container = document.getElementById(`featurable-${widgetId}`);
-    const wrap = document.getElementById(`featurable-wrap-${widgetId}`);
+    const wrap = document.getElementById('jexora-elfsight-wrap');
+    const container = document.getElementById('jexora-elfsight-app');
     if (!container) return;
 
-    const existingScript = document.getElementById('jexora-featurable-v2-script');
-    if (existingScript) existingScript.remove();
+    if (!document.getElementById('jexora-elfsight-platform-script')) {
+      const script = document.createElement('script');
+      script.id = 'jexora-elfsight-platform-script';
+      script.src = 'https://elfsightcdn.com/platform.js';
+      script.async = true;
+      document.body.appendChild(script);
+    }
 
-    const script = document.createElement('script');
-    script.id = 'jexora-featurable-v2-script';
-    script.src = 'https://cdn.featurable.com/widget/v2/embed.js';
-    script.defer = true;
-    script.charset = 'UTF-8';
-    document.body.appendChild(script);
-
-    // Auto-reveal live Featurable feed ONLY when real GMB reviews sync (never show [EXAMPLE REVIEW] demos)
+    // Auto-reveal live Elfsight widget ONLY once switched from Elfsight default sample (20,965 reviews) to real JEXORA SOLUTIONS GMB
     if (wrap) {
       let checks = 0;
       const timer = setInterval(() => {
         checks += 1;
-        const rawText =
-          ((container.shadowRoot && container.shadowRoot.textContent) || '') +
-          ' ' +
-          (container.textContent || '');
-        const trimmed = rawText.trim();
-        if (trimmed.length > 40) {
-          clearInterval(timer);
-          if (!/\[EXAMPLE REVIEW\]/i.test(trimmed)) {
-            wrap.classList.remove('hidden');
+        const txt = (container.textContent || '').trim();
+        if (txt.length > 50) {
+          const isElfsightSample =
+            /20,965|20\.965|Eiffel Tower|Tour Eiffel|Central Park|Times Square/i.test(txt);
+          if (!isElfsightSample) {
+            clearInterval(timer);
+            wrap.removeAttribute('style');
             const staticList = document.getElementById('jexora-real-google-reviews-list');
             if (staticList) staticList.classList.add('hidden');
+          } else if (checks >= 20) {
+            clearInterval(timer);
           }
-        } else if (checks >= 15) {
+        } else if (checks >= 20) {
           clearInterval(timer);
         }
-      }, 600);
+      }, 700);
     }
   }
 
   function renderGoogleReviewSection() {
-    const widgetId = getActiveFeaturableWidgetId();
-
     return `
       <section id="google-reviews" aria-label="Google Reviews" class="bg-[#F2F7FF] text-[#0E2A6E] py-12 sm:py-14 border-t border-[#D5E3F8]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <!-- Real Google Maps Review Cards (Exact Google Maps Layout + Live Auto-Updating Relative Time) -->
+          <!-- Real Google Maps Review Card (Shown cleanly while Elfsight source is being published) -->
           <div id="jexora-real-google-reviews-list" class="space-y-4">
             ${renderGoogleReviewCards(REAL_GOOGLE_REVIEWS)}
           </div>
 
-          <!-- Live Featurable Auto-Sync Container (Replaces automatically once GMB location is connected in Featurable) -->
-          <div id="featurable-wrap-${escapeHtml(widgetId)}" class="hidden bg-white border border-[#D5E3F8] p-4 sm:p-6 shadow-sm">
-            <div id="featurable-${escapeHtml(widgetId)}" data-featurable-async></div>
+          <!-- Official Elfsight Live Google Reviews Auto-Sync Widget (Auto-reveals as soon as JEXORA SOLUTIONS is published in Elfsight) -->
+          <div id="jexora-elfsight-wrap" style="position:absolute;left:-99999px;width:100%;max-width:1200px;height:1px;overflow:hidden;opacity:0;pointer-events:none;">
+            <div id="jexora-elfsight-app" class="elfsight-app-${ELFSIGHT_WIDGET_ID}"></div>
           </div>
         </div>
       </section>
