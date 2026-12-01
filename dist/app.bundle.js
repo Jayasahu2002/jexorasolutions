@@ -379,10 +379,10 @@
       focusTag: 'Classes & Retreats',
       iconName: 'heart',
       description:
-        'Calm, cohesive brand storytelling, international search visibility and enquiry funnels for yoga studios, wellness coaches and retreats.',
-      channels: ['Global SEO & AEO', 'Retreat Landing Pages', 'Community Social Content'],
+        'Dedicated digital marketing agency for yoga studios, wellness coaches and international retreats — combining local SEO services for yoga studios, AEO & GEO visibility, and high-converting retreat funnels.',
+      channels: ['Local & Global Yoga SEO', 'Retreat Landing Pages', 'Wellness Reels & Social Content'],
       image: '/assets/ind-yoga.jpg',
-      alt: 'Yoga & Wellness studio and retreat digital marketing by JEXORA SOLUTIONS',
+      alt: 'Digital marketing agency for yoga studios and wellness retreats by JEXORA SOLUTIONS',
     },
     {
       id: 'astrology-spirituality',
@@ -390,10 +390,10 @@
       focusTag: 'Consultation Funnels',
       iconName: 'moon',
       description:
-        'Content marketing, social media authority and conversion-focused websites that bring genuine international consultation enquiries.',
-      channels: ['SEO & Content Hubs', 'Reels & Trust Creatives', 'WhatsApp Booking Funnels'],
+        'Specialized digital marketing services for astrologers and spiritual brands — pairing an SEO agency for astrology websites with trust-building Reels and WhatsApp lead generation for Vedic astrologers worldwide.',
+      channels: ['Astrology Website SEO & AEO', 'Reels & Trust Creatives', 'WhatsApp Consultation Funnels'],
       image: '/assets/ind-astrology.jpg',
-      alt: 'Astrology & Spirituality digital marketing services by JEXORA SOLUTIONS',
+      alt: 'Digital marketing services for astrologers and spiritual brands by JEXORA SOLUTIONS',
     },
     {
       id: 'travel-tourism',
@@ -401,10 +401,10 @@
       focusTag: 'Tour Package Leads',
       iconName: 'plane',
       description:
-        'Inspiring destination storytelling, targeted paid campaigns and streamlined enquiry funnels for high-value tour packages.',
-      channels: ['Package Landing Pages', 'Meta & WhatsApp Leads', 'Seasonal SEO'],
+        'Results-focused digital marketing for travel agency businesses and tour operators — uniting SEO strategies for boutique travel agencies, PPC advertising for travel companies, and Click-to-WhatsApp tour package lead funnels.',
+      channels: ['Tour Operator Lead Funnels', 'Travel PPC & Meta Ads', 'Destination & Seasonal SEO'],
       image: '/assets/ind-travel.jpg',
-      alt: 'Travel & Tourism marketing and tour enquiry funnels by JEXORA SOLUTIONS',
+      alt: 'Digital marketing for travel agency businesses and tour operators by JEXORA SOLUTIONS',
     },
   ];
 
@@ -2404,9 +2404,9 @@
       <main>
         ${renderPageBanner(
           'INDUSTRIES',
-          'SECTOR EXPERTISE',
-          'Marketing Adapted to Your Industry',
-          'We shape channels, messaging and creative around how your customers actually discover and choose businesses like yours.'
+          'SPECIALIZED NICHE MARKETING',
+          'Digital Marketing for Yoga, Astrology & Travel Brands',
+          'Tailored SEO, AEO & GEO, Google & Meta Ads, and Click-to-WhatsApp lead generation funnels engineered specifically for Yoga & Wellness studios, Astrology & Spirituality practices, and Travel & Tourism agencies worldwide.'
         )}
 
         <section class="bg-[#F2F7FF] text-[#0E2A6E] py-16 sm:py-20 lg:py-24">

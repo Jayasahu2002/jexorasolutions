@@ -92,75 +92,75 @@
       },
       '/industries': {
         label: 'Industries We Serve',
-        title: 'Industries We Serve | JEXORA SOLUTIONS Agency',
+        title: 'Yoga, Astrology & Travel Marketing Agency | JEXORA',
         description:
-          'Tailored digital marketing playbooks for Yoga & Wellness studios, Astrology & Spirituality brands, and Travel & Tourism businesses worldwide.',
+          'Specialized digital marketing agency for yoga studios, astrologers, and travel agencies — SEO, AEO & GEO, Google Ads, Reels, and WhatsApp lead funnels.',
         keywords:
-          'Yoga and Wellness Digital Marketing, Astrology Marketing Agency, Spirituality Brand Marketing, Travel and Tourism Digital Marketing, Retreat Marketing, Tour Package Lead Generation',
+          'digital marketing agency for yoga studios, local SEO services for yoga studios, digital marketing services for astrologers, SEO agency for astrology websites, lead generation for Vedic astrologers, digital marketing for travel agency business, lead generation funnel for tour operators, PPC advertising agency for travel companies',
         robots: 'index, follow',
-        ogTitle: 'Industries We Serve — Yoga, Astrology & Travel | JEXORA SOLUTIONS',
+        ogTitle: 'Digital Marketing for Yoga, Astrology & Travel Brands | JEXORA SOLUTIONS',
         ogDescription:
-          'Specialized digital marketing strategies for Yoga & Wellness, Astrology & Spirituality, and Travel & Tourism brands worldwide.',
+          'Specialized SEO, AEO & GEO, paid ads, and WhatsApp lead generation funnels for Yoga & Wellness, Astrology & Spirituality, and Travel & Tourism brands.',
         ogImage: 'https://jexorasolutions.com/og-cover.jpg',
-        priority: '0.8',
+        priority: '0.85',
         changefreq: 'monthly',
       },
       '/blog': {
         label: 'Blog & Insights Index',
-        title: 'Digital Growth Blog & Playbooks | JEXORA SOLUTIONS',
+        title: 'SEO, AEO, GEO & Small Business Blog | JEXORA SOLUTIONS',
         description:
-          'Actionable guides from JEXORA SOLUTIONS on SEO, AEO & GEO AI search, Google & Meta Ads, Click-to-WhatsApp funnels, high-converting web UX, and reels.',
+          'Actionable guides on digital marketing services for small businesses, AEO & GEO optimization for AI Overviews, Click-to-WhatsApp ads, and landing page CRO.',
         keywords:
-          'Digital Marketing Blog, SEO Guide, AEO GEO Guide, Google Ads Tips, WhatsApp Marketing Funnel, Landing Page CRO, Instagram Reels Strategy',
+          'digital marketing services for small businesses, GEO optimization strategies for small business, optimizing content for ChatGPT and Gemini search, Click to WhatsApp ads vs lead generation forms, conversion engineered landing page patterns, short form reels hook formula',
         robots: 'index, follow',
-        ogTitle: 'Digital Growth Insights & Playbooks | JEXORA SOLUTIONS Blog',
+        ogTitle: 'SEO, AEO, GEO & Small Business Growth Playbooks | JEXORA SOLUTIONS Blog',
         ogDescription:
-          'Actionable guides on SEO, AI search visibility, paid acquisition, conversion web design and reels.',
+          'Practical guides on AI search optimization (AEO & GEO), Click-to-WhatsApp ad funnels, small business digital marketing, and conversion web design.',
         ogImage: 'https://jexorasolutions.com/og-cover.jpg',
         priority: '0.85',
         changefreq: 'weekly',
       },
       '/faq': {
         label: 'Frequently Asked Questions',
-        title: 'Frequently Asked Questions | JEXORA SOLUTIONS Agency',
+        title: 'Digital Marketing, AEO & GEO FAQ | JEXORA SOLUTIONS',
         description:
-          'Clear answers about JEXORA SOLUTIONS digital marketing services, worldwide delivery, AEO & GEO AI search, timelines, pricing transparency, and consultations.',
+          'Clear answers on SEO vs AEO & GEO optimization, Click-to-WhatsApp ads vs lead forms, timelines, and digital marketing for yoga, astrology & travel brands.',
         keywords:
-          'JEXORA SOLUTIONS FAQ, Digital Marketing Questions, SEO Timeline, Google Ads ROI, AEO GEO Explained, Worldwide Marketing Agency',
+          'difference between SEO AEO and GEO marketing, Click to WhatsApp ads vs lead generation forms, how to optimize for Google AI Overviews, digital marketing FAQ for small business, SEO agency for astrology websites, yoga studio marketing FAQ',
         robots: 'index, follow',
-        ogTitle: 'Frequently Asked Questions | JEXORA SOLUTIONS',
+        ogTitle: 'Digital Marketing, SEO, AEO & GEO FAQ | JEXORA SOLUTIONS',
         ogDescription:
-          'Everything founders and marketing teams ask about our 8 specialist digital marketing services and worldwide execution.',
+          'Straight answers on AEO & GEO AI search visibility, Click-to-WhatsApp ads, SEO timelines, and global digital marketing services.',
         ogImage: 'https://jexorasolutions.com/og-cover.jpg',
         priority: '0.8',
         changefreq: 'monthly',
       },
       '/about': {
         label: 'About Us & Founder',
-        title: 'About JEXORA SOLUTIONS | Meet Founder Jigyasa Sahu',
+        title: 'About JEXORA SOLUTIONS | Founder Jigyasa Sahu Agency',
         description:
-          'Meet JEXORA SOLUTIONS and founder Jigyasa Sahu. A worldwide strategic partner helping ambitious businesses strengthen their online presence and scale globally.',
+          'Meet Jigyasa Sahu, founder of JEXORA SOLUTIONS — an international digital marketing agency specializing in SEO, AEO & GEO, paid ads, web design & reels.',
         keywords:
-          'About JEXORA SOLUTIONS, Jigyasa Sahu, Digital Marketing Agency Founder, Worldwide Marketing Partner',
+          'JEXORA SOLUTIONS founder Jigyasa Sahu, international digital marketing agency for small business, AEO and GEO optimization agency, digital marketing agency for yoga studios, digital marketing services for astrologers',
         robots: 'index, follow',
-        ogTitle: 'About JEXORA SOLUTIONS — A Strategic Partner for Digital Growth',
+        ogTitle: 'About JEXORA SOLUTIONS — Founded by Jigyasa Sahu',
         ogDescription:
-          'Creative minds, strategic thinking — meet Jigyasa Sahu and the worldwide JEXORA SOLUTIONS team.',
+          'Meet Jigyasa Sahu and the JEXORA SOLUTIONS team helping yoga, astrology, travel, and small businesses grow worldwide.',
         ogImage: 'https://jexorasolutions.com/assets/founder-jigyasa-sahu.jpg',
         priority: '0.8',
         changefreq: 'monthly',
       },
       '/contact': {
         label: 'Contact & Free Consultation',
-        title: 'Contact JEXORA SOLUTIONS | Free Growth Proposal',
+        title: 'Free Digital Marketing Consultation | JEXORA SOLUTIONS',
         description:
-          'Book a free strategy consultation with JEXORA SOLUTIONS. Share your project goals for a transparent custom proposal covering SEO, AEO/GEO, Ads, Web, or Reels.',
+          'Book a free digital marketing consultation with JEXORA SOLUTIONS for SEO, AEO & GEO, Google & Meta Ads, Click-to-WhatsApp funnels, web design, or reels.',
         keywords:
-          'Contact JEXORA SOLUTIONS, Free Digital Marketing Consultation, Request SEO Proposal, Hire Digital Marketing Agency',
+          'free digital marketing consultation for small business, hire SEO and AEO agency, request Google Ads proposal, WhatsApp lead generation consultation, digital marketing agency for yoga studios, SEO agency for astrology websites',
         robots: 'index, follow',
-        ogTitle: 'Request Your Free Growth Proposal | JEXORA SOLUTIONS',
+        ogTitle: 'Book a Free Digital Marketing Consultation | JEXORA SOLUTIONS',
         ogDescription:
-          'Share your goals and receive a tailored digital growth roadmap from our strategy team.',
+          'Share your goals and get a tailored SEO, AEO & GEO, paid ads, or web design roadmap from JEXORA SOLUTIONS.',
         ogImage: 'https://jexorasolutions.com/og-cover.jpg',
         priority: '0.9',
         changefreq: 'monthly',
