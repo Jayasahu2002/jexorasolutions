@@ -313,6 +313,7 @@
     const post = (blogPostsRef || []).find((p) => p.slug === slug);
     if (!post) return;
     const baseUrl = (cfg.siteUrl || 'https://jexorasolutions.com').replace(/\/+$/, '');
+    const normPath = pathname === '/' ? '/' : `${pathname.replace(/\/+$/, '')}/`;
     const schema = {
       '@context': 'https://schema.org',
       '@graph': [
@@ -320,8 +321,8 @@
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
-            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${baseUrl}/blog` },
-            { '@type': 'ListItem', position: 3, name: post.title, item: `${baseUrl}${pathname}` },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${baseUrl}/blog/` },
+            { '@type': 'ListItem', position: 3, name: post.title, item: `${baseUrl}${normPath}` },
           ],
         },
         {
@@ -343,7 +344,7 @@
               url: `${baseUrl}/assets/jexora-logo.png`,
             },
           },
-          mainEntityOfPage: `${baseUrl}${pathname}`,
+          mainEntityOfPage: `${baseUrl}${normPath}`,
         },
       ],
     };
@@ -427,7 +428,8 @@
     const cfg = getConfig();
     const pageMeta = cfg.pages[pathname] || cfg.pages['/'];
     const baseUrl = (cfg.siteUrl || 'https://jexorasolutions.com').replace(/\/+$/, '');
-    const fullUrl = pathname === '/' ? `${baseUrl}/` : `${baseUrl}${pathname}`;
+    const fullUrl =
+      pathname === '/' ? `${baseUrl}/` : `${baseUrl}${pathname.replace(/\/+$/, '')}/`;
 
     document.title = pageMeta.title || cfg.pages['/'].title;
     setMetaTag('meta[name="description"]', 'name', 'description', pageMeta.description || '');
@@ -555,7 +557,7 @@
       })
       .map((route) => {
         const p = cfg.pages[route];
-        const loc = route === '/' ? `${baseUrl}/` : `${baseUrl}${route}`;
+        const loc = route === '/' ? `${baseUrl}/` : `${baseUrl}${route.replace(/\/+$/, '')}/`;
         return `  <url>\n    <loc>${loc}</loc>\n    <changefreq>${p.changefreq || 'monthly'}</changefreq>\n    <priority>${p.priority || '0.8'}</priority>\n  </url>`;
       })
       .join('\n');
@@ -1546,6 +1548,12 @@
           }
         })
         .catch(() => {});
+
+    const isAdminRoute = window.location.pathname.replace(/\/+$/, '') === '/seo-admin';
+    if (!isAdminRoute) {
+      loadStaticFallback();
+      return;
+    }
 
     fetch('/api/seo-config', { cache: 'no-store' })
       .then((res) => {

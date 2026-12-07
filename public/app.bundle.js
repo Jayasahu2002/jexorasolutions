@@ -992,7 +992,10 @@
     document.title = meta.title;
     const descEl = document.querySelector('meta[name="description"]');
     if (descEl) descEl.setAttribute('content', meta.desc);
-    const fullUrl = `https://jexorasolutions.com${pathname === '/' ? '/' : pathname}`;
+    const fullUrl =
+      pathname === '/'
+        ? 'https://jexorasolutions.com/'
+        : `https://jexorasolutions.com${pathname.replace(/\/+$/, '')}/`;
     const canonEl = document.querySelector('link[rel="canonical"]');
     if (canonEl) canonEl.setAttribute('href', fullUrl);
     const ogTitle = document.querySelector('meta[property="og:title"]');
