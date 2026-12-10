@@ -719,33 +719,27 @@
       category: 'Web & UX',
       categoryKey: 'web',
       date: 'October 2026',
-      readTime: '7 min read',
+      updatedDate: 'December 10, 2026',
+      dateIso: '2026-12-10',
+      readTime: '11 min read',
       author: 'Jaya Sahu',
       authorRole: 'Founder & Growth Strategist',
       serviceLink: 'Website & Landing Page Design',
       image: '/assets/bp-web-ux.jpg',
+      imageAlt: '7 Conversion-Engineered Landing Page Patterns That Double Qualified Enquiries',
+      richArticle: true,
+      seoTitle: '7 Conversion-Engineered Landing Page Patterns | JEXORA',
+      seoKeywords:
+        'conversion engineered landing page patterns, high converting landing page design, landing page optimization for Google Ads, Core Web Vitals landing page, A/B testing landing pages, increase qualified enquiries',
       title: '7 Conversion-Engineered Landing Page Patterns That Double Qualified Enquiries',
       excerpt:
-        'Traffic means nothing if your website leaks conversions. Explore the above-the-fold hierarchy, trust signals, and mobile-first UX patterns behind high-performing agency builds.',
+        'Explore 7 conversion-engineered landing page patterns, high-converting page structure, Core Web Vitals speed targets, A/B testing tips, and CRO metrics to grow enquiries.',
       keyTakeaways: [
-        'Place your core value proposition, primary CTA, and lightweight enquiry form cleanly above the fold.',
-        'Eliminate bloated scripts and heavy unoptimized images so mobile pages load in under two seconds.',
-        'Match landing page headlines directly to the exact ad copy or search query that brought the visitor.',
+        'Apply 7 proven patterns: Value Prop Hero, Problem-Solution, Trust-First Proof, Short Form, Benefits-First, Mobile Speed & Clear CTAs.',
+        'Structure service landing pages for both Google Ads message match and organic SEO search intent.',
+        'Measure real CRO performance, Core Web Vitals (LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1), and disciplined A/B tests.',
       ],
-      sections: [
-        {
-          heading: 'Message Match & Above-the-Fold Clarity',
-          body: 'Visitors decide within three seconds whether your website feels trustworthy and relevant. Lead with a bold, unmistakable headline, concise supporting copy, and a clear next step — never bury your primary call-to-action below walls of filler text.',
-        },
-        {
-          heading: 'Visual Proof Over Generic Claims',
-          body: 'Replace vague marketing buzzwords with transparent deliverables, structured process steps, industry playbooks, and real client feedback. When visitors understand exactly what happens after they click submit, conversion friction drops sharply.',
-        },
-        {
-          heading: 'Mobile-First Speed & Frictionless Forms',
-          body: 'Over 70% of paid social and local search traffic arrives on mobile. Keep enquiry forms concise, ensure tap targets are comfortable, and offer an instant WhatsApp alternative for buyers who prefer direct chat.',
-        },
-      ],
+      sections: [],
     },
     {
       slug: 'short-form-reels-three-second-hook-playbook',

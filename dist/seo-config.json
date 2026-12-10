@@ -154,6 +154,18 @@
       "ogImage": "https://jexorasolutions.com/assets/bp-google-ads.jpg",
       "priority": "0.85",
       "changefreq": "monthly"
+    },
+    "/blog/conversion-engineered-landing-page-patterns": {
+      "label": "Blog: 7 Landing Page Patterns",
+      "title": "7 Conversion-Engineered Landing Page Patterns | JEXORA",
+      "description": "Explore 7 conversion-engineered landing page patterns, high-converting page structure, Core Web Vitals speed targets, A/B testing tips, and CRO metrics to grow enquiries.",
+      "keywords": "conversion engineered landing page patterns, high converting landing page design, landing page optimization for Google Ads, Core Web Vitals landing page, A/B testing landing pages, increase qualified enquiries",
+      "robots": "index, follow",
+      "ogTitle": "7 Conversion-Engineered Landing Page Patterns That Double Qualified Enquiries",
+      "ogDescription": "Explore 7 conversion-engineered landing page patterns, high-converting page structure, Core Web Vitals speed targets, A/B testing tips, and CRO metrics to grow enquiries.",
+      "ogImage": "https://jexorasolutions.com/assets/bp-web-ux.jpg",
+      "priority": "0.85",
+      "changefreq": "monthly"
     }
   }
 }
