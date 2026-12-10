@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="v2-title v2-desc">
+  <title id="v2-title">How Small Businesses Win the Google Local Map Pack Visual</title>
+  <desc id="v2-desc">Four core pillars that drive Google Local Map Pack rankings: Google Business Profile, NAP Consistency, Authentic Reviews, and Fast Mobile Technical SEO.</desc>
+  <defs>
+    <linearGradient id="v2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F7FF"/>
+      <stop offset="100%" stop-color="#E4EFFD"/>
+    </linearGradient>
+    <filter id="v2Shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0E2A6E" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="640" fill="url(#v2Bg)"/>
+  <rect width="1200" height="8" fill="#1D58C8"/>
+
+  <!-- Header -->
+  <text x="60" y="58" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1D58C8" letter-spacing="2">LOCAL SEO &amp; TECHNICAL HEALTH VISUAL</text>
+  <text x="60" y="98" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#0E2A6E">4 High-Impact Drivers of Google Local Map Pack Rankings</text>
+  <text x="60" y="128" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#4B638C">Combine strong local signals with fast, secure technical SEO to earn top map and organic placements.</text>
+
+  <!-- 2x2 Spacious Executive Grid (526px wide x 190px tall each) -->
+  <!-- Card 1 -->
+  <g transform="translate(60, 162)" filter="url(#v2Shadow)">
+    <rect width="526" height="190" rx="8" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect width="8" height="190" rx="4" fill="#0E2A6E"/>
+    <rect x="32" y="24" width="110" height="24" rx="12" fill="#FEE2E2"/>
+    <text x="87" y="40" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">CRITICAL IMPACT</text>
+    <text x="32" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0E2A6E">1. Google Business Profile</text>
+    <text x="32" y="116" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">Claim and verify your profile with accurate primary</text>
+    <text x="32" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">categories, real business photos, services, and hours.</text>
+    <text x="32" y="168" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1D58C8">Result: Direct visibility in Google Maps Top 3</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(614, 162)" filter="url(#v2Shadow)">
+    <rect width="526" height="190" rx="8" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect width="8" height="190" rx="4" fill="#1D58C8"/>
+    <rect x="32" y="24" width="110" height="24" rx="12" fill="#FEE2E2"/>
+    <text x="87" y="40" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">CRITICAL IMPACT</text>
+    <text x="32" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0E2A6E">2. Authentic Reviews &amp; Replies</text>
+    <text x="32" y="116" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">Encourage real customer reviews consistently and reply</text>
+    <text x="32" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">politely to every review to signal active prominence.</text>
+    <text x="32" y="168" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1D58C8">Result: Higher click-through trust and phone calls</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(60, 380)" filter="url(#v2Shadow)">
+    <rect width="526" height="190" rx="8" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect width="8" height="190" rx="4" fill="#2563EB"/>
+    <rect x="32" y="24" width="96" height="24" rx="12" fill="#DBEAFE"/>
+    <text x="80" y="40" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#1D58C8" text-anchor="middle">HIGH IMPACT</text>
+    <text x="32" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0E2A6E">3. 100% NAP Consistency</text>
+    <text x="32" y="116" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">Keep your Business Name, Address, and Phone number</text>
+    <text x="32" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">identical across your website, socials, and directories.</text>
+    <text x="32" y="168" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1D58C8">Result: Strong entity verification for Google Search</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(614, 380)" filter="url(#v2Shadow)">
+    <rect width="526" height="190" rx="8" fill="#FFFFFF" stroke="#D5E3F8" stroke-width="1.5"/>
+    <rect width="8" height="190" rx="4" fill="#00B8FF"/>
+    <rect x="32" y="24" width="96" height="24" rx="12" fill="#DBEAFE"/>
+    <text x="80" y="40" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#1D58C8" text-anchor="middle">HIGH IMPACT</text>
+    <text x="32" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0E2A6E">4. Fast Mobile Site &amp; Sitemap</text>
+    <text x="32" y="116" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">Aim for sub-2.5s mobile loads, active HTTPS padlock,</text>
+    <text x="32" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#4B638C">and a submitted XML sitemap inside Search Console.</text>
+    <text x="32" y="168" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1D58C8">Result: Faster indexing and lower mobile bounce rate</text>
+  </g>
+
+  <!-- Footer Note -->
+  <text x="600" y="612" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0E2A6E" text-anchor="middle">JEXORA SOLUTIONS  ·  SEO &amp; Local Growth Partner  ·  +91 74278 37194  ·  solutionsjexora@gmail.com</text>
+</svg>

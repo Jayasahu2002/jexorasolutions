@@ -580,6 +580,33 @@
 
   const BLOG_POSTS = [
     {
+      slug: 'how-to-get-website-on-top-of-google-search',
+      category: 'Search & AI',
+      categoryKey: 'search',
+      date: 'December 10, 2026',
+      updatedDate: 'December 10, 2026',
+      dateIso: '2026-12-10',
+      readTime: '9 min read',
+      author: 'JEXORA SOLUTIONS Editorial Team',
+      authorRole: 'SEO & Local Growth Team',
+      serviceLink: 'SEO Optimization',
+      image: '/assets/blog-google-top-ranking-banner.jpg',
+      imageAlt: 'JEXORA SOLUTIONS Small Business SEO Guide — How to Get Your Website on Top of Google Search',
+      richArticle: true,
+      seoTitle: 'How to Get Your Website on Top of Google Search | JEXORA',
+      seoKeywords:
+        'how to get your website on top of Google search, local SEO for small businesses, Google ranking tips for small businesses, small business SEO tips, SEO services for small businesses, how to rank a small business on Google, improve local search rankings',
+      title: 'How to Get Your Website on Top of Google Search: The Ultimate Small Business Guide',
+      excerpt:
+        'Learn how to get your website on top of Google search with 7 proven local SEO, on-page, technical speed, and backlink tips for small businesses worldwide.',
+      keyTakeaways: [
+        'Target long-tail local & niche keywords aligned with buyer intent instead of ultra-competitive broad terms.',
+        'Optimize Google Business Profile, NAP consistency, and authentic reviews to win the Local Map Pack.',
+        'Pair people-first E-E-A-T content with sub-2.5s mobile speed, HTTPS, XML sitemaps, and local backlinks.',
+      ],
+      sections: [],
+    },
+    {
       slug: 'digital-marketing-services-for-small-businesses',
       category: 'Small Business Growth',
       categoryKey: 'search',

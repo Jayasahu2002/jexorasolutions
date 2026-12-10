@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="v1-title v1-desc">
+  <title id="v1-title">7-Step Blueprint to Get Your Website on Top of Google Search</title>
+  <desc id="v1-desc">Visual roadmap of seven SEO steps for small businesses: Keyword Intent, On-Page SEO, Local Map Pack, E-E-A-T Content, Technical Speed, Backlinks, and Performance Tracking.</desc>
+  <defs>
+    <linearGradient id="v1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E2A6E"/>
+      <stop offset="60%" stop-color="#143992"/>
+      <stop offset="100%" stop-color="#1D58C8"/>
+    </linearGradient>
+    <linearGradient id="v1Bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D58C8"/>
+      <stop offset="100%" stop-color="#00B8FF"/>
+    </linearGradient>
+    <filter id="v1Shadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0A1E52" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#v1Bg)"/>
+  <g opacity="0.06" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="0" y1="360" x2="1200" y2="360"/>
+    <line x1="0" y1="480" x2="1200" y2="480"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="415" y="28" width="370" height="28" rx="14" fill="#00B8FF" fill-opacity="0.18" stroke="#7DD8FF" stroke-opacity="0.55"/>
+  <text x="600" y="47" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#7DD8FF" text-anchor="middle" letter-spacing="1.6">JEXORA SOLUTIONS · GOOGLE RANKING ROADMAP</text>
+  <text x="600" y="94" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="middle">7 Steps to Get Your Website on Top of Google Search</text>
+  <text x="600" y="122" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" fill="#D5E3F8" text-anchor="middle">A practical small business SEO blueprint built for steady Page-1 visibility and enquiries.</text>
+
+  <!-- Row 1: Steps 01, 02, 03, 04 (260px wide each, 18px gap, starts x=53) -->
+  <g transform="translate(53, 152)" filter="url(#v1Shadow)">
+    <rect width="260" height="218" rx="8" fill="#FFFFFF"/>
+    <rect width="260" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="20" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="42" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">01</text>
+    <text x="20" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">Keyword Research</text>
+    <text x="20" y="106" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">&amp; Search Intent</text>
+    <text x="20" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">Target long-tail local phrases</text>
+    <text x="20" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">that match buyer intent</text>
+    <text x="20" y="178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">instead of broad terms.</text>
+  </g>
+
+  <g transform="translate(331, 152)" filter="url(#v1Shadow)">
+    <rect width="260" height="218" rx="8" fill="#FFFFFF"/>
+    <rect width="260" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="20" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="42" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">02</text>
+    <text x="20" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">On-Page SEO</text>
+    <text x="20" y="106" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">Fundamentals</text>
+    <text x="20" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">Optimize title tags, meta</text>
+    <text x="20" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">descriptions, H1-H3 structure,</text>
+    <text x="20" y="178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">and descriptive alt text.</text>
+  </g>
+
+  <g transform="translate(609, 152)" filter="url(#v1Shadow)">
+    <rect width="260" height="218" rx="8" fill="#FFFFFF"/>
+    <rect width="260" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="20" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="42" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">03</text>
+    <text x="20" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">Local SEO &amp;</text>
+    <text x="20" y="106" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">Google Map Pack</text>
+    <text x="20" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">Verify Google Business Profile,</text>
+    <text x="20" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">keep NAP consistent, and</text>
+    <text x="20" y="178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">collect authentic reviews.</text>
+  </g>
+
+  <g transform="translate(887, 152)" filter="url(#v1Shadow)">
+    <rect width="260" height="218" rx="8" fill="#FFFFFF"/>
+    <rect width="260" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="20" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="42" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">04</text>
+    <text x="20" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">Helpful, People-</text>
+    <text x="20" y="106" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#0E2A6E">First Content</text>
+    <text x="20" y="138" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">Publish E-E-A-T guides with</text>
+    <text x="20" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">real examples, checklists, and</text>
+    <text x="20" y="178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B638C">fresh periodic updates.</text>
+  </g>
+
+  <!-- Row 2: Steps 05, 06, 07 (350px wide each, 22px gap, starts x=53) -->
+  <g transform="translate(53, 396)" filter="url(#v1Shadow)">
+    <rect width="350" height="206" rx="8" fill="#FFFFFF"/>
+    <rect width="350" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="22" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="44" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">05</text>
+    <text x="22" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#0E2A6E">Technical SEO &amp; Page Speed</text>
+    <text x="22" y="114" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Mobile-first layout, HTTPS security,</text>
+    <text x="22" y="136" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Core Web Vitals under 2.5 seconds,</text>
+    <text x="22" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">and a clean XML sitemap in GSC.</text>
+  </g>
+
+  <g transform="translate(425, 396)" filter="url(#v1Shadow)">
+    <rect width="350" height="206" rx="8" fill="#FFFFFF"/>
+    <rect width="350" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="22" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="44" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">06</text>
+    <text x="22" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#0E2A6E">Backlinks &amp; Internal Links</text>
+    <text x="22" y="114" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Connect blog posts to core service</text>
+    <text x="22" y="136" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">pages and earn trusted mentions</text>
+    <text x="22" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">from local partners and press.</text>
+  </g>
+
+  <g transform="translate(797, 396)" filter="url(#v1Shadow)">
+    <rect width="350" height="206" rx="8" fill="#FFFFFF"/>
+    <rect width="350" height="6" rx="3" fill="url(#v1Bar)"/>
+    <rect x="22" y="24" width="44" height="26" rx="13" fill="#EEF4FD"/>
+    <text x="44" y="41" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1D58C8" text-anchor="middle">07</text>
+    <text x="22" y="84" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#0E2A6E">Track Progress &amp; Scale</text>
+    <text x="22" y="114" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Monitor impressions, clicks, and</text>
+    <text x="22" y="136" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">real leads in Search Console and</text>
+    <text x="22" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#4B638C">Google Analytics every month.</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="53" y="628" width="1094" height="62" rx="8" fill="#FFFFFF" fill-opacity="0.12" stroke="#00B8FF" stroke-width="1.5"/>
+  <text x="600" y="665" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">JEXORA SOLUTIONS   •   Call / WhatsApp: +91 74278 37194   •   jexorasolutions.com</text>
+</svg>
