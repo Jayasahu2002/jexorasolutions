@@ -178,6 +178,18 @@
       "ogImage": "https://jexorasolutions.com/assets/digital-marketing-growth.jpg",
       "priority": "0.85",
       "changefreq": "monthly"
+    },
+    "/blog/restaurants-hotels-local-seo-direct-bookings": {
+      "label": "Blog: Hospitality Local SEO & Reels",
+      "title": "Restaurants & Hotels: Local SEO + Reels Direct Bookings | JEXORA",
+      "description": "Learn how restaurants and hotels turn Local SEO, Google Business Profile, Instagram Reels, and optimized booking websites into direct reservations with a 30-day plan.",
+      "keywords": "local SEO for restaurants and hotels, hotel direct booking strategy, Instagram Reels for restaurants, Google Business Profile for hotels, hospitality digital marketing guide, restaurant local SEO keywords",
+      "robots": "index, follow",
+      "ogTitle": "How Restaurants & Hotels Turn Local Search + Visual Reels Into Direct Bookings",
+      "ogDescription": "Learn how restaurants and hotels turn Local SEO, Google Business Profile, Instagram Reels, and optimized booking websites into direct reservations with a 30-day plan.",
+      "ogImage": "https://jexorasolutions.com/assets/ind-restaurants.jpg",
+      "priority": "0.85",
+      "changefreq": "monthly"
     }
   }
 }

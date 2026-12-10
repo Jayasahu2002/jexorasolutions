@@ -773,33 +773,27 @@
       category: 'Industry Growth',
       categoryKey: 'paid',
       date: 'October 2026',
-      readTime: '6 min read',
-      author: 'JEXORA Strategy Desk',
-      authorRole: 'Hospitality Growth Team',
+      updatedDate: 'December 10, 2026',
+      dateIso: '2026-12-10',
+      readTime: '13 min read',
+      author: 'Jaya Sahu',
+      authorRole: 'Founder & Growth Strategist',
       serviceLink: 'Google Ads Management',
       image: '/assets/ind-restaurants.jpg',
+      imageAlt: 'How Restaurants and Hotels Turn Local Search and Visual Reels Into Direct Bookings',
+      richArticle: true,
+      seoTitle: 'Restaurants & Hotels: Local SEO + Reels Direct Bookings | JEXORA',
+      seoKeywords:
+        'local SEO for restaurants and hotels, hotel direct booking strategy, Instagram Reels for restaurants, Google Business Profile for hotels, hospitality digital marketing guide, restaurant local SEO keywords',
       title: 'How Restaurants & Hotels Turn Local Search + Visual Reels Into Direct Bookings',
       excerpt:
-        'Reduce dependence on high-commission aggregators and OTAs by combining hyper-local SEO, mouth-watering visual reels, and targeted local booking campaigns.',
+        'Learn how restaurants and hotels turn Local SEO, Google Business Profile, Instagram Reels, and optimized booking websites into direct reservations with a 30-day plan.',
       keyTakeaways: [
-        'Optimize Google Business profiles, menus, and local search keywords to dominate near-me discovery.',
-        'Run hyper-local radius Meta campaigns during peak dining and weekend travel planning windows.',
-        'Route enquiries directly to WhatsApp table reservations and zero-commission direct booking pages.',
+        'Win Google Local Search across Relevance, Distance, and Prominence with verified GBP profiles and authentic reviews.',
+        'Pair 7 visual Reels strategies with mobile-first direct booking pages to reduce reliance on third-party OTAs.',
+        'Follow the 30-day hospitality plan, keyword tables, and UTM reservation tracking to measure real direct bookings.',
       ],
-      sections: [
-        {
-          heading: 'Capturing High-Intent Local & Travel Searches',
-          body: 'Diners and travelers search with immediate intent. Accurate local search visibility, crisp photography, and fast mobile pages ensure your restaurant or boutique hotel stands out the moment guests compare options.',
-        },
-        {
-          heading: 'Experiential Visuals That Trigger Instant Cravings',
-          body: 'Hospitality is deeply visual. High-retention reels showcasing ambiance, signature dishes, and warm guest experiences outperform static discount flyers by wide margins across Instagram and Facebook.',
-        },
-        {
-          heading: 'Owning Repeat Guests Directly',
-          body: 'Instead of paying commissions on every repeat visit, build direct WhatsApp booking links and seasonal offer campaigns so loyal guests book straight with your venue.',
-        },
-      ],
+      sections: [],
     },
     {
       slug: 'global-consultation-funnels-high-trust-brands',
