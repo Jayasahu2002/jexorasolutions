@@ -145,6 +145,14 @@
             <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">Compress large image files so they load fast, and write descriptive Alt Text explaining what the image shows for both accessibility and image search rankings.</p>
           </div>
         </div>
+
+        <!-- Visual 2: On-Page SEO Anatomy & Google SERP Snippet -->
+        <figure class="my-6 border border-[#D5E3F8] bg-white shadow-md overflow-hidden rounded-lg">
+          <img src="/assets/blog-onpage-seo-anatomy-visual.jpg" alt="Visual blueprint showing On-Page SEO anatomy: title tag under 60 characters, meta description, H1 to H3 heading hierarchy, and image optimization" width="1200" height="640" loading="lazy" decoding="async" class="w-full h-auto block" />
+          <figcaption class="px-4 py-3 text-xs text-[#4B638C] bg-[#F2F7FF] border-t border-[#D5E3F8]">
+            Anatomy of a Page-1 optimized small business page: crisp title tag, compelling meta description, logical H1–H3 structure, and compressed images with descriptive Alt text.
+          </figcaption>
+        </figure>
       </section>
 
       <!-- Step 3 -->
@@ -229,6 +237,14 @@
             <p class="text-xs sm:text-sm text-[#4B638C] leading-relaxed">Connect your website to <a href="https://support.google.com/webmasters/" target="_blank" rel="noopener noreferrer" class="text-[#1D58C8] font-semibold underline underline-offset-2 hover:text-[#0E2A6E]">Google Search Console</a> (a free tool from Google) and submit your sitemap so new pages get indexed quickly.</p>
           </div>
         </div>
+
+        <!-- Visual 4: Core Web Vitals & Technical SEO Dashboard -->
+        <figure class="my-6 border border-[#D5E3F8] bg-white shadow-md overflow-hidden rounded-lg">
+          <img src="/assets/blog-core-web-vitals-speed-visual.jpg" alt="Technical SEO and Core Web Vitals dashboard highlighting page speed under 2.5 seconds, mobile-first design, HTTPS SSL security, and XML sitemap indexing" width="1200" height="640" loading="lazy" decoding="async" class="w-full h-auto block" />
+          <figcaption class="px-4 py-3 text-xs text-[#4B638C] bg-[#F2F7FF] border-t border-[#D5E3F8]">
+            The four technical SEO pillars every small business website needs: sub-2.5s Core Web Vitals speed, mobile-first layout, active HTTPS security, and XML sitemap submission.
+          </figcaption>
+        </figure>
       </section>
 
       <!-- Step 6 -->
@@ -262,7 +278,7 @@
               Get a free technical SEO, Local Map Pack, and keyword audit from JEXORA SOLUTIONS.
             </p>
             <p class="text-xs sm:text-sm text-[#7DD8FF] pt-1 font-semibold">
-              Call / WhatsApp: <a href="https://wa.me/917427837194" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">+91 74278 37194</a> · Email: <a href="mailto:solutionsjexora@gmail.com" class="underline hover:text-white">solutionsjexora@gmail.com</a>
+              Call / WhatsApp: <a href="https://wa.me/917427837194" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">+91 74278 37194</a> · Website: <a href="https://jexorasolutions.com/" class="underline hover:text-white">jexorasolutions.com</a>
             </p>
           </div>
           <a href="/contact?service=SEO%20Optimization" data-link class="ds-btn-gradient px-6 py-3.5 shrink-0">
