@@ -644,7 +644,7 @@
       author: 'JEXORA SOLUTIONS Editorial Team',
       authorRole: 'Digital Marketing & SEO Content Team',
       serviceLink: 'SEO Optimization',
-      image: '/assets/digital-marketing-services-for-small-businesses.jpg',
+      image: '/assets/digital-marketing-services-small-business-banner.jpg',
       imageAlt: 'Digital marketing services for small businesses.',
       richArticle: true,
       seoTitle: 'Digital Marketing Services for Small Businesses',
