@@ -782,7 +782,7 @@
       image: '/assets/ind-restaurants.jpg',
       imageAlt: 'How Restaurants and Hotels Turn Local Search and Visual Reels Into Direct Bookings',
       richArticle: true,
-      seoTitle: 'Restaurants & Hotels: Local SEO + Reels Direct Bookings | JEXORA',
+      seoTitle: 'Restaurants & Hotels: Local SEO & Reels Bookings | JEXORA',
       seoKeywords:
         'local SEO for restaurants and hotels, hotel direct booking strategy, Instagram Reels for restaurants, Google Business Profile for hotels, hospitality digital marketing guide, restaurant local SEO keywords',
       title: 'How Restaurants & Hotels Turn Local Search + Visual Reels Into Direct Bookings',
@@ -809,7 +809,7 @@
       image: '/assets/ind-astrology.jpg',
       imageAlt: 'Building High-Trust Global Consultation Funnels Across Borders and Time Zones',
       richArticle: true,
-      seoTitle: 'Global Consultation Funnels Across Borders & Time Zones | JEXORA',
+      seoTitle: 'Global Consultation Funnels Across Time Zones | JEXORA',
       seoKeywords:
         'global consultation funnel, international client acquisition strategy, time zone appointment scheduling, international SEO agency, high trust consultation landing page, cross border lead generation',
       title: 'Building High-Trust Global Consultation Funnels Across Borders & Time Zones',

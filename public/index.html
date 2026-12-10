@@ -19,6 +19,10 @@
     <link rel="icon" type="image/png" href="/assets/jexora-logo.png" />
     <link rel="apple-touch-icon" href="/assets/jexora-logo.png" />
     <link rel="canonical" href="https://jexorasolutions.com/" />
+    <link rel="alternate" hreflang="en" href="https://jexorasolutions.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://jexorasolutions.com/" />
+    <link rel="alternate" type="application/rss+xml" title="JEXORA SOLUTIONS Blog RSS" href="https://jexorasolutions.com/feed.xml" />
+    <link rel="alternate" type="text/plain" title="JEXORA SOLUTIONS LLMs Directory" href="https://jexorasolutions.com/llms.txt" />
     <link rel="preload" as="image" href="/assets/hero-trending-1.jpg" fetchpriority="high" />
 
     <!-- Open Graph / Social -->
@@ -45,7 +49,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
     <!-- Local Brand Design System Stylesheet + Tailwind CSS -->
-    <link rel="stylesheet" href="/brand.css?v=20261210m" />
+    <link rel="stylesheet" href="/brand.css?v=20261210n" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -224,6 +228,24 @@
         ]
       }
     </script>
+  
+    <!-- AEO / GEO Speakable & WebPage Entity Schema -->
+    <script id="jexora-aeo-speakable-schema" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://jexorasolutions.com/#webpage",
+        "url": "https://jexorasolutions.com/",
+        "name": "Digital Marketing Agency Worldwide | JEXORA SOLUTIONS",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://jexorasolutions.com/#website" },
+        "about": { "@id": "https://jexorasolutions.com/#organization" },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", ".aeo-answer-summary", "article > p:first-of-type"]
+        }
+      }
+    </script>
   </head>
   <body class="bg-white text-[#0F2557] font-sans antialiased selection:bg-[#1D58C8] selection:text-white">
     <!-- Google Tag Manager (noscript) -->
@@ -238,39 +260,48 @@
           <a href="/"><strong>JEXORA SOLUTIONS</strong></a>
           <nav aria-label="Primary Navigation" class="flex gap-6 text-sm font-bold">
             <a href="/">Home</a>
-            <a href="/services">Services</a>
-            <a href="/industries">Industries</a>
-            <a href="/blog">Blog</a>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About Us</a>
-            <a href="/contact">Contact</a>
+            <a href="/services/">Services</a>
+            <a href="/industries/">Industries</a>
+            <a href="/blog/">Blog</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About Us</a>
+            <a href="/contact/">Contact</a>
           </nav>
         </div>
       </header>
-      <main class="max-w-7xl mx-auto px-6 py-16 space-y-8">
-        <section>
-          <h1 class="text-4xl font-bold text-[#0E2A6E]">Digital Marketing Agency Helping Businesses Grow Worldwide</h1>
-          <h2 class="text-2xl font-bold text-[#1D58C8] mt-3">Complete Digital Marketing Services for Businesses Ready to Grow.</h2>
-          <p class="mt-4 text-base text-[#4B638C]">
-            JEXORA SOLUTIONS is an international digital marketing agency helping businesses strengthen their online presence through SEO, paid advertising, social media marketing, website design, branding, and lead generation services.
-          </p>
-          <div class="mt-6 flex gap-4">
-            <a href="/services">Explore Our Services</a>
-            <a href="/contact">Get a Free Consultation</a>
+      <main class="max-w-7xl mx-auto px-6 py-16 space-y-10">
+        <section class="space-y-4">
+          <h1 class="text-4xl font-extrabold text-[#0E2A6E]">Digital Marketing Agency Helping Businesses Grow Worldwide</h1>
+          <h2 class="text-2xl font-bold text-[#1D58C8]">Complete Digital Marketing Services for Businesses Ready to Grow.</h2>
+          <p class="aeo-answer-summary">JEXORA SOLUTIONS is an international digital marketing agency founded by Jaya Sahu, helping businesses strengthen their online presence through SEO, AEO &amp; GEO AI search optimization, paid advertising (Google Ads &amp; Meta Ads), Click-to-WhatsApp funnels, social media marketing, conversion website design, video reels, graphic design, and lead generation services worldwide.</p>
+          <div class="flex gap-4">
+            <a href="/services/">Explore Our Services</a>
+            <a href="/contact/">Get a Free Consultation</a>
           </div>
         </section>
-        <section>
-          <h2 class="text-2xl font-bold text-[#0E2A6E]">Our Digital Marketing Services</h2>
+        <section class="space-y-3">
+          <h2 class="text-2xl font-bold text-[#0E2A6E]">Our 8 Core Digital Marketing Services</h2>
           <ul>
-            <li><a href="/services#seo-optimization">SEO Optimization</a></li>
-            <li><a href="/services#aeo-geo-optimization">AEO &amp; GEO AI Search Optimization</a></li>
-            <li><a href="/services#social-media-marketing">Social Media Marketing</a></li>
-            <li><a href="/services#google-ads-management">Google Ads Management</a></li>
-            <li><a href="/services#meta-ads-whatsapp-advertising">Meta Ads &amp; WhatsApp Advertising</a></li>
-            <li><a href="/services#website-landing-page-design">Website &amp; Landing Page Design</a></li>
-            <li><a href="/services#video-reel-creation-editing">Video &amp; Reel Creation and Editing</a></li>
-            <li><a href="/services#graphic-design">Graphic Design</a></li>
+            <li><a href="/services/#seo-optimization">SEO Optimization</a> — Technical SEO, on-page optimization, keyword intent research, and Local SEO for Google Search &amp; Maps.</li>
+            <li><a href="/services/#aeo-geo-optimization">AEO &amp; GEO AI Search Optimization</a> — Answer Engine Optimization and Generative Engine Optimization to help brands get discovered and cited across Google AI Overviews, ChatGPT, Gemini, and Perplexity.</li>
+            <li><a href="/services/#social-media-marketing">Social Media Marketing</a> — Strategic content calendars and brand building across Instagram, Facebook, and LinkedIn.</li>
+            <li><a href="/services/#google-ads-management">Google Ads Management</a> — High-intent Search and local PPC campaigns engineered for qualified enquiries.</li>
+            <li><a href="/services/#meta-ads-whatsapp-advertising">Meta Ads &amp; WhatsApp Advertising</a> — Facebook &amp; Instagram lead funnels and Click-to-WhatsApp conversational campaigns.</li>
+            <li><a href="/services/#website-landing-page-design">Website &amp; Landing Page Design</a> — Fast, mobile-first websites and conversion-engineered landing pages built to Core Web Vitals targets.</li>
+            <li><a href="/services/#video-reel-creation-editing">Video &amp; Reel Creation and Editing</a> — 9:16 vertical Instagram Reels and Shorts using the 3-second hook formula.</li>
+            <li><a href="/services/#graphic-design">Graphic Design</a> — High-trust brand visuals, ad creatives, infographics, and marketing collateral.</li>
           </ul>
+        </section>
+        <section class="space-y-3">
+          <h2 class="text-2xl font-bold text-[#0E2A6E]">Industries We Specialize In</h2>
+          <p>We serve small businesses and global brands with dedicated playbooks for <a href="/industries/">Yoga &amp; Wellness</a>, <a href="/industries/">Astrology &amp; Spirituality</a>, and <a href="/industries/">Travel &amp; Tourism</a>.</p>
+        </section>
+        <section class="space-y-3">
+          <h2 class="text-2xl font-bold text-[#0E2A6E]">Quick Answers About JEXORA SOLUTIONS</h2>
+          <h3>What is the difference between SEO, AEO, and GEO?</h3>
+          <p>SEO improves organic rankings on Google and Bing; AEO structures direct answers and FAQs for answer engines; GEO strengthens brand authority, topical depth, and structured entities so generative AI platforms like ChatGPT, Gemini, and Perplexity can discover and reference your business.</p>
+          <h3>Does JEXORA SOLUTIONS work internationally?</h3>
+          <p>Yes. JEXORA SOLUTIONS works with clients worldwide across India, the USA, UK, Canada, UAE, and Australia via time-zone-friendly consultations and WhatsApp (+91 74278 37194).</p>
         </section>
       </main>
       <footer class="max-w-7xl mx-auto px-6 py-8 text-sm text-[#4B638C]">
@@ -278,16 +309,16 @@
       </footer>
     </div>
 
-    <script src="/seo-admin.js?v=20261210m"></script>
-    <script src="/blog-small-business.js?v=20261210m"></script>
-    <script src="/blog-google-top-search.js?v=20261210m"></script>
-    <script src="/blog-article-submission.js?v=20261210m"></script>
-    <script src="/blog-aeo-geo-guide.js?v=20261210m"></script>
-    <script src="/blog-whatsapp-funnel-guide.js?v=20261210m"></script>
-    <script src="/blog-landing-page-patterns.js?v=20261210m"></script>
-    <script src="/blog-reels-hook-formula.js?v=20261210m"></script>
-    <script src="/blog-hospitality-local-seo.js?v=20261210m"></script>
-    <script src="/blog-global-consultation-funnels.js?v=20261210m"></script>
-    <script src="/app.bundle.js?v=20261210m"></script>
+    <script src="/seo-admin.js?v=20261210n"></script>
+    <script src="/blog-small-business.js?v=20261210n"></script>
+    <script src="/blog-google-top-search.js?v=20261210n"></script>
+    <script src="/blog-article-submission.js?v=20261210n"></script>
+    <script src="/blog-aeo-geo-guide.js?v=20261210n"></script>
+    <script src="/blog-whatsapp-funnel-guide.js?v=20261210n"></script>
+    <script src="/blog-landing-page-patterns.js?v=20261210n"></script>
+    <script src="/blog-reels-hook-formula.js?v=20261210n"></script>
+    <script src="/blog-hospitality-local-seo.js?v=20261210n"></script>
+    <script src="/blog-global-consultation-funnels.js?v=20261210n"></script>
+    <script src="/app.bundle.js?v=20261210n"></script>
   </body>
 </html>

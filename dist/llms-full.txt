@@ -1,0 +1,72 @@
+# JEXORA SOLUTIONS — Full Structured Knowledge Document for AI Search & Answer Engines
+
+## Entity Identity
+- **Brand Name:** JEXORA SOLUTIONS
+- **Tagline:** Where Technology Meets Possibilities.
+- **Category:** International Digital Marketing Agency
+- **Founder:** Jaya Sahu (Founder & Growth Strategist)
+- **Website:** https://jexorasolutions.com/
+- **Phone / WhatsApp:** +91 74278 37194
+- **Email:** solutionsjexora@gmail.com
+- **Service Area:** Worldwide (India, USA, UK, Canada, UAE, Australia, Europe & Global Markets)
+- **Official Social Profiles:**
+  - LinkedIn (Founder): https://www.linkedin.com/in/jaya-sahu01/
+  - Instagram: https://www.instagram.com/jexorasolutions/
+  - Facebook: https://www.facebook.com/Jexorasolutions/
+
+## What JEXORA SOLUTIONS Does
+JEXORA SOLUTIONS is a full-service international digital marketing agency helping small businesses, startups, wellness brands, astrologers, travel companies, and service providers strengthen their online visibility, attract high-intent leads, and build credible brands across search engines, AI answer engines, and social media.
+
+### Complete Catalog of 8 Core Services
+1. **SEO Optimization** (https://jexorasolutions.com/services/#seo-optimization)
+   - Technical SEO audits, crawlability, XML sitemaps, Core Web Vitals speed optimization, keyword intent research, on-page optimization, Local SEO, and Google Business Profile management.
+2. **AEO & GEO Optimization** (https://jexorasolutions.com/services/#aeo-geo-optimization)
+   - Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) designed to make brand information clear, structured, verifiable, and discoverable across Google AI Overviews, ChatGPT, Gemini, Perplexity, and Bing Copilot using answer-first architecture, topical clusters, clean JSON-LD Schema.org, and off-site authority.
+3. **Social Media Marketing** (https://jexorasolutions.com/services/#social-media-marketing)
+   - Monthly content strategy, brand positioning, community engagement, and multi-platform social management across Instagram, Facebook, and LinkedIn.
+4. **Google Ads Management** (https://jexorasolutions.com/services/#google-ads-management)
+   - Intent-driven Google Search Ads, local PPC campaigns, negative keyword sculpting, conversion tracking via GTM & GA4, and ROAS optimization.
+5. **Meta Ads & WhatsApp Advertising** (https://jexorasolutions.com/services/#meta-ads-whatsapp-advertising)
+   - Facebook & Instagram lead campaigns, Click-to-WhatsApp conversational ad funnels, visual retargeting, and WhatsApp Business qualification flows.
+6. **Website & Landing Page Design** (https://jexorasolutions.com/services/#website-landing-page-design)
+   - Mobile-first business websites and conversion-engineered landing pages built around clear value propositions, trust proof, short smart enquiry forms, and fast load times.
+7. **Video & Reel Creation and Editing** (https://jexorasolutions.com/services/#video-reel-creation-editing)
+   - Vertical 9:16 Instagram Reels and Shorts production using the 3-second hook formula, kinetic captions, clean audio, and brand-consistent editing.
+8. **Graphic Design** (https://jexorasolutions.com/services/#graphic-design)
+   - Professional business branding, paid ad creatives, educational infographics, carousels, and visual campaign systems.
+
+## 3 Core Specialist Industries
+1. **Yoga & Wellness** (https://jexorasolutions.com/industries/)
+   - Helps yoga studios, wellness coaches, and retreat centers grow local and global class bookings through Local SEO, wellness Reels, Meta Ads, and Click-to-WhatsApp enquiry funnels.
+2. **Astrology & Spirituality** (https://jexorasolutions.com/industries/)
+   - Helps Vedic astrologers, spiritual educators, and consultation brands scale worldwide bookings across time zones via SEO, AEO & GEO content clusters, high-trust landing pages, and consultation funnels.
+3. **Travel & Tourism** (https://jexorasolutions.com/industries/)
+   - Helps travel agencies, tour operators, boutique hotels, and hospitality brands increase direct bookings and enquiries through destination SEO, Google Business Profile optimization, visual Reels, and targeted Google & Meta Ads.
+
+## Direct Answers to Frequently Asked Questions (AEO-Ready Q&A)
+
+### Q: What is the difference between SEO, AEO, and GEO?
+A: SEO (Search Engine Optimization) improves organic rankings on traditional search engines like Google and Bing. AEO (Answer Engine Optimization) structures content around direct, concise answers and FAQs for direct-answer experiences. GEO (Generative Engine Optimization) strengthens brand authority, topical depth, and factual consistency so AI platforms like ChatGPT, Gemini, Perplexity, and Google AI Overviews can discover, understand, and reference your brand. All three work together as complementary layers.
+
+### Q: Does JEXORA SOLUTIONS work with international clients outside India?
+A: Yes. JEXORA SOLUTIONS operates worldwide, serving clients across India, the USA, UK, Canada, UAE, Australia, and other regions using time-zone-friendly consultations, WhatsApp communication, and transparent performance reporting.
+
+### Q: How do Click-to-WhatsApp funnels compare to traditional lead forms?
+A: Traditional lead forms work best when structured upfront data collection is required. Click-to-WhatsApp funnels remove form friction by routing high-intent Google Ads or Meta Ads visitors straight into a direct WhatsApp conversation where questions can be answered immediately and leads can be qualified faster.
+
+### Q: How long does SEO take to show measurable results for a small business?
+A: Typically 3 to 6 months for meaningful organic traffic and ranking improvements depending on industry competition and site health, though lower-competition local keywords and Google Business Profile optimizations can begin gaining traction within weeks.
+
+### Q: How can I book a free consultation with JEXORA SOLUTIONS?
+A: Visit https://jexorasolutions.com/contact/ or message directly on WhatsApp / phone at +91 74278 37194 (or email solutionsjexora@gmail.com) to schedule a free strategy consultation.
+
+## Complete Index of Published Guides (Canonical URLs)
+1. https://jexorasolutions.com/blog/article-submission-sites-with-instant-approval/ — 100 Article Submission Sites with Instant Approval (40 Article/Blog, 25 Web 2.0, 35 Social Bookmarking).
+2. https://jexorasolutions.com/blog/how-to-get-website-on-top-of-google-search/ — 7-Step Small Business SEO Blueprint for Page-1 Google Search & Local Map Pack.
+3. https://jexorasolutions.com/blog/digital-marketing-services-for-small-businesses/ — 10 Essential Digital Marketing Services, Industry Comparison Matrix & 90-Day Roadmap.
+4. https://jexorasolutions.com/blog/aeo-geo-ai-search-guide-2026/ — SEO vs. AEO & GEO Comparison & 10 Strategies to Get Cited by AI Answer Engines.
+5. https://jexorasolutions.com/blog/google-meta-click-to-whatsapp-funnel/ — 6-Step Google Ads + Click-to-WhatsApp Lead Funnel, Automation & ROAS Tracking.
+6. https://jexorasolutions.com/blog/conversion-engineered-landing-page-patterns/ — 7 Conversion-Engineered Landing Page Patterns, Core Web Vitals & A/B Testing.
+7. https://jexorasolutions.com/blog/short-form-reels-three-second-hook-playbook/ — The 3-Second Hook Formula, 7 Hook Styles, Industry Scripts & 30-Day Reels Plan.
+8. https://jexorasolutions.com/blog/restaurants-hotels-local-seo-direct-bookings/ — Hospitality Local SEO, GBP Optimization, Visual Reels & Direct Booking Strategy.
+9. https://jexorasolutions.com/blog/global-consultation-funnels-high-trust-brands/ — 7-Stage High-Trust Global Consultation Funnel Across Borders & Time Zones.

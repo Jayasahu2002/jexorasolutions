@@ -1,5 +1,54 @@
+# JEXORA SOLUTIONS — Technical SEO, AEO & GEO Crawler Directives
+# https://jexorasolutions.com/robots.txt
+
 User-agent: *
 Allow: /
 Disallow: /seo-admin
+Disallow: /seo-admin/
 
+# Explicitly welcome major Search Engines & AI Answer / Generative Crawlers (AEO & GEO)
+User-agent: Googlebot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /seo-admin
+
+User-agent: Bingbot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /seo-admin
+
+User-agent: GPTBot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /seo-admin
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /seo-admin
+
+# Primary Discovery Endpoints
 Sitemap: https://jexorasolutions.com/sitemap.xml
+# LLM & AI Search Directory: https://jexorasolutions.com/llms.txt
+# Full AI Context Document: https://jexorasolutions.com/llms-full.txt
+# RSS Blog Feed: https://jexorasolutions.com/feed.xml

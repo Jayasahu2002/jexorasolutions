@@ -19,6 +19,10 @@
     <link rel="icon" type="image/png" href="/assets/jexora-logo.png" />
     <link rel="apple-touch-icon" href="/assets/jexora-logo.png" />
     <link rel="canonical" href="https://jexorasolutions.com/about/" />
+    <link rel="alternate" hreflang="en" href="https://jexorasolutions.com/about/" />
+    <link rel="alternate" hreflang="x-default" href="https://jexorasolutions.com/about/" />
+    <link rel="alternate" type="application/rss+xml" title="JEXORA SOLUTIONS Blog RSS" href="https://jexorasolutions.com/feed.xml" />
+    <link rel="alternate" type="text/plain" title="JEXORA SOLUTIONS LLMs Directory" href="https://jexorasolutions.com/llms.txt" />
 
     <!-- Open Graph / Social -->
     <meta property="og:type" content="website" />
@@ -43,7 +47,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
     <!-- Local Brand Design System Stylesheet + Tailwind CSS -->
-    <link rel="stylesheet" href="/brand.css?v=20261210m" />
+    <link rel="stylesheet" href="/brand.css?v=20261210n" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -69,6 +73,24 @@
     <script id="jexora-static-route-schema" type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jexorasolutions.com/"},{"@type":"ListItem","position":2,"name":"About Us","item":"https://jexorasolutions.com/about/"}]},{"@type":"AboutPage","name":"About JEXORA SOLUTIONS","url":"https://jexorasolutions.com/about/","mainEntity":{"@type":"Person","name":"Jaya Sahu","jobTitle":"Founder & Growth Strategist","sameAs":"https://www.linkedin.com/in/jaya-sahu01/"}}]}
     </script>
+  
+    <!-- AEO / GEO Speakable & WebPage Entity Schema -->
+    <script id="jexora-aeo-speakable-schema" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://jexorasolutions.com/about/#webpage",
+        "url": "https://jexorasolutions.com/about/",
+        "name": "About JEXORA SOLUTIONS | Founder Jaya Sahu Agency",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://jexorasolutions.com/#website" },
+        "about": { "@id": "https://jexorasolutions.com/#organization" },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", ".aeo-answer-summary", "article > p:first-of-type"]
+        }
+      }
+    </script>
   </head>
   <body class="bg-white text-[#0F2557] font-sans antialiased selection:bg-[#1D58C8] selection:text-white">
     <!-- Google Tag Manager (noscript) -->
@@ -82,31 +104,43 @@
         <div class="max-w-7xl mx-auto flex items-center justify-between">
           <a href="/"><strong>JEXORA SOLUTIONS</strong></a>
           <nav aria-label="Primary Navigation" class="flex gap-6 text-sm font-bold">
-            <a href="/">Home</a><a href="/services">Services</a><a href="/industries">Industries</a>
-            <a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/about">About Us</a><a href="/contact">Contact</a>
+            <a href="/">Home</a><a href="/services/">Services</a><a href="/industries/">Industries</a>
+            <a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="/about/">About Us</a><a href="/contact/">Contact</a>
           </nav>
         </div>
       </header>
-      <main class="max-w-5xl mx-auto px-6 py-16 space-y-6">
+      <main class="max-w-5xl mx-auto px-6 py-16 space-y-8">
         <h1>About JEXORA SOLUTIONS — Founded by Jaya Sahu</h1>
-        <p>Meet Jaya Sahu, founder of JEXORA SOLUTIONS — an international digital marketing agency specializing in SEO, AEO &amp; GEO, paid ads, web design &amp; reels.</p>
-        <h2>Meet Founder Jaya Sahu</h2><p>JEXORA SOLUTIONS is an international digital marketing agency helping Yoga &amp; Wellness, Astrology &amp; Spirituality, Travel &amp; Tourism, and small businesses strengthen their online presence worldwide.</p>
+        <p class="aeo-answer-summary">JEXORA SOLUTIONS is an international digital marketing agency founded by Jaya Sahu (Founder &amp; Growth Strategist). Guided by the motto "Where Technology Meets Possibilities," we help small businesses, startups, and specialist brands in Yoga &amp; Wellness, Astrology &amp; Spirituality, and Travel &amp; Tourism grow across Google Search, AI answer engines, and social media worldwide.</p>
+        <section>
+          <h2>Meet Founder Jaya Sahu</h2>
+          <p>Jaya Sahu founded JEXORA SOLUTIONS to bridge technical SEO, modern AEO &amp; GEO AI search visibility, conversion-engineered web design, and creative short-form video into measurable business growth. Connect with Jaya Sahu on LinkedIn at https://www.linkedin.com/in/jaya-sahu01/.</p>
+        </section>
+        <section>
+          <h2>Our 8 Specialist Capabilities</h2>
+          <p>We deliver SEO Optimization, AEO &amp; GEO Optimization, Social Media Marketing, Google Ads Management, Meta Ads &amp; WhatsApp Advertising, Website &amp; Landing Page Design, Video &amp; Reel Creation and Editing, and Graphic Design under one roof.</p>
+        </section>
+        <section>
+          <h2>Global Reach &amp; Direct Contact</h2>
+          <p>JEXORA SOLUTIONS serves clients across India, the USA, UK, Canada, UAE, Australia, and global markets. Contact us directly on Call / WhatsApp at +91 74278 37194 or email solutionsjexora@gmail.com.</p>
+        </section>
+        <p><a href="/services/">View Services</a> · <a href="/blog/">Read Our SEO &amp; AI Search Guides</a> · <a href="/contact/">Book a Free Consultation</a></p>
       </main>
       <footer class="max-w-5xl mx-auto px-6 py-8 text-sm text-[#4B638C]">
         <p>© 2026 JEXORA SOLUTIONS · <a href="mailto:solutionsjexora@gmail.com">solutionsjexora@gmail.com</a></p>
       </footer>
     </div>
 
-    <script src="/seo-admin.js?v=20261210m"></script>
-    <script src="/blog-small-business.js?v=20261210m"></script>
-    <script src="/blog-google-top-search.js?v=20261210m"></script>
-    <script src="/blog-article-submission.js?v=20261210m"></script>
-    <script src="/blog-aeo-geo-guide.js?v=20261210m"></script>
-    <script src="/blog-whatsapp-funnel-guide.js?v=20261210m"></script>
-    <script src="/blog-landing-page-patterns.js?v=20261210m"></script>
-    <script src="/blog-reels-hook-formula.js?v=20261210m"></script>
-    <script src="/blog-hospitality-local-seo.js?v=20261210m"></script>
-    <script src="/blog-global-consultation-funnels.js?v=20261210m"></script>
-    <script src="/app.bundle.js?v=20261210m"></script>
+    <script src="/seo-admin.js?v=20261210n"></script>
+    <script src="/blog-small-business.js?v=20261210n"></script>
+    <script src="/blog-google-top-search.js?v=20261210n"></script>
+    <script src="/blog-article-submission.js?v=20261210n"></script>
+    <script src="/blog-aeo-geo-guide.js?v=20261210n"></script>
+    <script src="/blog-whatsapp-funnel-guide.js?v=20261210n"></script>
+    <script src="/blog-landing-page-patterns.js?v=20261210n"></script>
+    <script src="/blog-reels-hook-formula.js?v=20261210n"></script>
+    <script src="/blog-hospitality-local-seo.js?v=20261210n"></script>
+    <script src="/blog-global-consultation-funnels.js?v=20261210n"></script>
+    <script src="/app.bundle.js?v=20261210n"></script>
   </body>
 </html>
