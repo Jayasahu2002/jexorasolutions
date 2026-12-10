@@ -666,7 +666,7 @@
       categoryKey: 'search',
       date: 'November 2026',
       readTime: '6 min read',
-      author: 'Jigyasa Sahu',
+      author: 'Jaya Sahu',
       authorRole: 'Founder & Growth Strategist',
       serviceLink: 'AEO & GEO Optimization',
       image: '/assets/bp-seo-ai.jpg',
@@ -732,7 +732,7 @@
       categoryKey: 'web',
       date: 'October 2026',
       readTime: '7 min read',
-      author: 'Jigyasa Sahu',
+      author: 'Jaya Sahu',
       authorRole: 'Founder & Growth Strategist',
       serviceLink: 'Website & Landing Page Design',
       image: '/assets/bp-web-ux.jpg',
@@ -831,7 +831,7 @@
       categoryKey: 'search',
       date: 'September 2026',
       readTime: '5 min read',
-      author: 'Jigyasa Sahu',
+      author: 'Jaya Sahu',
       authorRole: 'Founder & Growth Strategist',
       serviceLink: 'SEO Optimization',
       image: '/assets/ind-astrology.jpg',
@@ -1004,7 +1004,7 @@
       '/about': {
         title:
           'About Us | JEXORA SOLUTIONS — A Strategic Partner for Digital Growth',
-        desc: 'Meet JEXORA SOLUTIONS and founder Jigyasa Sahu. We help businesses strengthen their online presence, reach relevant audiences and grow their brands.',
+        desc: 'Meet JEXORA SOLUTIONS and founder Jaya Sahu. We help businesses strengthen their online presence, reach relevant audiences and grow their brands.',
       },
       '/services': {
         title: 'Digital Marketing Services | JEXORA SOLUTIONS',
@@ -2295,20 +2295,20 @@
                 <div class="relative max-w-[260px] w-full">
                   <div class="absolute -bottom-3 -right-3 inset-y-3 inset-x-3 border-2 border-[#00B8FF] pointer-events-none"></div>
                   <div class="relative bg-white border border-[#D5E3F8] overflow-hidden shadow-lg">
-                    <img src="/assets/founder-jigyasa-sahu.jpg" alt="Jigyasa Sahu — Founder of JEXORA SOLUTIONS" class="w-full h-auto object-cover object-top" />
+                    <img src="/assets/founder-jaya-sahu.jpg" alt="Jaya Sahu — Founder of JEXORA SOLUTIONS" class="w-full h-auto object-cover object-top" />
                   </div>
                 </div>
               </div>
               <div class="lg:col-span-8 space-y-4">
                 <p class="ds-eyebrow-dark">FOUNDER &amp; STRATEGIST</p>
-                <h2 class="text-3xl font-extrabold text-[#0E2A6E]">Meet the Founder — Jigyasa Sahu</h2>
+                <h2 class="text-3xl font-extrabold text-[#0E2A6E]">Meet the Founder — Jaya Sahu</h2>
                 <div class="space-y-3 text-sm text-[#475569] leading-relaxed">
-                  <p>Jigyasa Sahu is the founder of JEXORA SOLUTIONS and a digital marketing professional passionate about creativity, strategic growth, and brand building.</p>
+                  <p>Jaya Sahu is the founder of JEXORA SOLUTIONS and a digital marketing professional passionate about creativity, strategic growth, and brand building.</p>
                   <p>She helps businesses strengthen their digital presence through strategic marketing, creative content, website development, search engine optimization and lead generation.</p>
                   <p>Her vision is to help brands grow beyond boundaries, connect meaningfully with their audiences, and build a powerful, lasting presence in the digital world.</p>
                 </div>
                 <div class="pt-3 flex flex-wrap items-center gap-4">
-                  <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-[#1D58C8]">Jigyasa Sahu · Founder</span>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-[#1D58C8]">Jaya Sahu · Founder</span>
                   <a href="/contact" data-link class="ds-btn-gradient px-6 py-3">
                     <span>BOOK A STRATEGY CALL</span>
                     ${getSvgIcon('chevronRight', 'w-4 h-4')}
@@ -2621,9 +2621,9 @@
                 <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-[#D5E3F8]">
                   <div class="flex items-center gap-3">
                     ${
-                      featured.author === 'Jigyasa Sahu'
+                      featured.author === 'Jaya Sahu'
                         ? `<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white shrink-0">
-                            <img src="/assets/founder-jigyasa-sahu.jpg" alt="${featured.author}" class="w-full h-full object-cover object-top" />
+                            <img src="/assets/founder-jaya-sahu.jpg" alt="${featured.author}" class="w-full h-full object-cover object-top" />
                           </div>`
                         : `<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white p-1.5 shrink-0 flex items-center justify-center">
                             <img src="/assets/jexora-logo.png" alt="${featured.author}" class="w-full h-full object-contain" />
@@ -2681,7 +2681,7 @@
   function renderBlogDetailPage(slug) {
     const post = BLOG_POSTS.find((p) => p.slug === slug) || BLOG_POSTS[0];
     const related = BLOG_POSTS.filter((p) => p.slug !== post.slug).slice(0, 3);
-    const isFounder = post.author === 'Jigyasa Sahu';
+    const isFounder = post.author === 'Jaya Sahu';
     const richPlugin =
       post.richArticle && window.JEXORA_RICH_BLOGS && window.JEXORA_RICH_BLOGS[post.slug]
         ? window.JEXORA_RICH_BLOGS[post.slug]
@@ -2720,7 +2720,7 @@
               ${
                 isFounder
                   ? `<div class="w-11 h-11 rounded-full overflow-hidden border-2 border-[#00B8FF] bg-white shrink-0">
-                      <img src="/assets/founder-jigyasa-sahu.jpg" alt="${post.author}" class="w-full h-full object-cover object-top" />
+                      <img src="/assets/founder-jaya-sahu.jpg" alt="${post.author}" class="w-full h-full object-cover object-top" />
                     </div>`
                   : `<div class="w-11 h-11 rounded-full bg-white border-2 border-[#7DD8FF] p-1.5 flex items-center justify-center shrink-0">
                       <img src="/assets/jexora-logo.png" alt="${post.author}" class="w-full h-full object-contain" />

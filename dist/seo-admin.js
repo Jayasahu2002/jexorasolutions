@@ -137,16 +137,16 @@
       },
       '/about': {
         label: 'About Us & Founder',
-        title: 'About JEXORA SOLUTIONS | Founder Jigyasa Sahu Agency',
+        title: 'About JEXORA SOLUTIONS | Founder Jaya Sahu Agency',
         description:
-          'Meet Jigyasa Sahu, founder of JEXORA SOLUTIONS — an international digital marketing agency specializing in SEO, AEO & GEO, paid ads, web design & reels.',
+          'Meet Jaya Sahu, founder of JEXORA SOLUTIONS — an international digital marketing agency specializing in SEO, AEO & GEO, paid ads, web design & reels.',
         keywords:
-          'JEXORA SOLUTIONS founder Jigyasa Sahu, international digital marketing agency for small business, AEO and GEO optimization agency, digital marketing agency for yoga studios, digital marketing services for astrologers',
+          'JEXORA SOLUTIONS founder Jaya Sahu, international digital marketing agency for small business, AEO and GEO optimization agency, digital marketing agency for yoga studios, digital marketing services for astrologers',
         robots: 'index, follow',
-        ogTitle: 'About JEXORA SOLUTIONS — Founded by Jigyasa Sahu',
+        ogTitle: 'About JEXORA SOLUTIONS — Founded by Jaya Sahu',
         ogDescription:
-          'Meet Jigyasa Sahu and the JEXORA SOLUTIONS team helping yoga, astrology, travel, and small businesses grow worldwide.',
-        ogImage: 'https://jexorasolutions.com/assets/founder-jigyasa-sahu.jpg',
+          'Meet Jaya Sahu and the JEXORA SOLUTIONS team helping yoga, astrology, travel, and small businesses grow worldwide.',
+        ogImage: 'https://jexorasolutions.com/assets/founder-jaya-sahu.jpg',
         priority: '0.8',
         changefreq: 'monthly',
       },
@@ -333,7 +333,7 @@
           datePublished: post.dateIso || '2026-11-29',
           dateModified: post.dateIso || '2026-11-29',
           author: {
-            '@type': post.author === 'Jigyasa Sahu' ? 'Person' : 'Organization',
+            '@type': post.author === 'Jaya Sahu' ? 'Person' : 'Organization',
             name: post.author,
           },
           publisher: {
@@ -1036,7 +1036,7 @@
               <span class="px-3 py-1 bg-[#DCFCE7] border border-[#86EFAC] text-[#15803D] text-xs font-extrabold">AI Answer Engine Ready</span>
             </div>
             <p class="text-xs text-[#4B638C] leading-relaxed">
-              Your website ships with <strong>ProfessionalService</strong> (Organization, Founder Jigyasa Sahu, 8 Specialist Services, Worldwide reach, Facebook/Instagram/LinkedIn <code>sameAs</code>), <strong>FAQPage</strong> (Rich FAQ snippets), and automatic <strong>BlogPosting</strong> JSON-LD schema on every blog article page.
+              Your website ships with <strong>ProfessionalService</strong> (Organization, Founder Jaya Sahu, 8 Specialist Services, Worldwide reach, Facebook/Instagram/LinkedIn <code>sameAs</code>), <strong>FAQPage</strong> (Rich FAQ snippets), and automatic <strong>BlogPosting</strong> JSON-LD schema on every blog article page.
             </p>
             <div class="space-y-4">
               ${existingSchemas
