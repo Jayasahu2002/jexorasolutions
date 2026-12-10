@@ -142,6 +142,18 @@
       "ogImage": "https://jexorasolutions.com/assets/bp-seo-ai.jpg",
       "priority": "0.85",
       "changefreq": "monthly"
+    },
+    "/blog/google-meta-click-to-whatsapp-funnel": {
+      "label": "Blog: Google Ads + WhatsApp Funnel",
+      "title": "Google Ads + Click-to-WhatsApp Funnels vs Lead Forms | JEXORA",
+      "description": "Learn how Google Ads + Click-to-WhatsApp funnels outperform cold lead forms with faster conversations, chat qualification, automation, ROAS tracking, and best practices.",
+      "keywords": "Click to WhatsApp funnel, Google Ads WhatsApp leads, Click to WhatsApp ads vs lead forms, WhatsApp lead generation strategy, Google Ads lead generation funnel, WhatsApp Business automation for leads",
+      "robots": "index, follow",
+      "ogTitle": "Why Google Ads + Click-to-WhatsApp Funnels Outperform Cold Lead Forms",
+      "ogDescription": "Learn how Google Ads + Click-to-WhatsApp funnels outperform cold lead forms with faster conversations, chat qualification, automation, ROAS tracking, and best practices.",
+      "ogImage": "https://jexorasolutions.com/assets/bp-google-ads.jpg",
+      "priority": "0.85",
+      "changefreq": "monthly"
     }
   }
 }
