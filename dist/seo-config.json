@@ -130,6 +130,18 @@
       "ogImage": "https://jexorasolutions.com/assets/digital-marketing-services-small-business-banner.jpg",
       "priority": "0.8",
       "changefreq": "monthly"
+    },
+    "/blog/aeo-geo-ai-search-guide-2026": {
+      "label": "Blog: SEO vs. AEO & GEO Guide",
+      "title": "SEO vs. AEO & GEO: How to Get Cited by AI Search | JEXORA",
+      "description": "Learn the difference between SEO, AEO and GEO optimization, how AI engines cite websites, and 10 proven strategies to get discovered on ChatGPT, Gemini, Perplexity & Google AI.",
+      "keywords": "SEO vs AEO vs GEO, Answer Engine Optimization, Generative Engine Optimization, how to get cited by ChatGPT, Google AI Overviews optimization, AI search optimization strategies, AEO and GEO services, difference between SEO AEO and GEO",
+      "robots": "index, follow",
+      "ogTitle": "SEO vs. AEO & GEO: How to Get Your Brand Cited by AI Answer Engines",
+      "ogDescription": "Learn the difference between SEO, AEO and GEO optimization, how AI engines cite websites, and 10 proven strategies to get discovered on ChatGPT, Gemini, Perplexity & Google AI.",
+      "ogImage": "https://jexorasolutions.com/assets/bp-seo-ai.jpg",
+      "priority": "0.85",
+      "changefreq": "monthly"
     }
   }
 }

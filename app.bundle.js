@@ -665,33 +665,27 @@
       category: 'Search & AI',
       categoryKey: 'search',
       date: 'November 2026',
-      readTime: '6 min read',
+      updatedDate: 'December 10, 2026',
+      dateIso: '2026-12-10',
+      readTime: '12 min read',
       author: 'Jaya Sahu',
       authorRole: 'Founder & Growth Strategist',
       serviceLink: 'AEO & GEO Optimization',
       image: '/assets/bp-seo-ai.jpg',
+      imageAlt: 'SEO vs. AEO and GEO: How to Get Your Brand Cited by AI Answer Engines',
+      richArticle: true,
+      seoTitle: 'SEO vs. AEO & GEO: How to Get Cited by AI Search | JEXORA',
+      seoKeywords:
+        'SEO vs AEO vs GEO, Answer Engine Optimization, Generative Engine Optimization, how to get cited by ChatGPT, Google AI Overviews optimization, AI search optimization strategies, AEO and GEO services, difference between SEO AEO and GEO',
       title: 'SEO vs. AEO & GEO: How to Get Your Brand Cited by AI Answer Engines',
       excerpt:
-        'Ranking on page one of Google is only half the battle. Learn how structured entities, answer-first architecture, and Schema.org help your business appear in AI-generated answers.',
+        'Learn the difference between SEO, AEO and GEO optimization, how AI engines cite websites, and 10 proven strategies to get discovered on ChatGPT, Gemini, Perplexity & Google AI.',
       keyTakeaways: [
-        'Structure core service pages around direct, verifiable answers rather than keyword-stuffed paragraphs.',
-        'Deploy clean JSON-LD Schema.org entities so both Google Search and AI crawlers understand your expertise.',
-        'Pair technical SEO crawl health with high-authority topic clusters to compound organic discovery globally.',
+        'Compare SEO, AEO, and GEO side-by-side across Google Search, AI Overviews, ChatGPT, Gemini, and Perplexity.',
+        'Follow 10 practical strategies covering question-based content, topical clusters, verifiable evidence, schema, and brand authority.',
+        'Use the small business AI search action plan and 8 FAQs to strengthen long-term search and AI discovery.',
       ],
-      sections: [
-        {
-          heading: 'Why Traditional SEO Alone Is No Longer Enough',
-          body: 'Buyers no longer scroll through ten blue links before making a decision. Increasingly, decision-makers ask AI search engines and conversational assistants for direct recommendations. Brands that only optimize for legacy keyword density risk becoming invisible inside AI summaries.',
-        },
-        {
-          heading: 'Building an Answer-First Content Architecture (AEO)',
-          body: 'Answer Engine Optimization focuses on clarity, specificity, and verifiable structure. Every high-value page should open with clear problem-solution framing, scannable checklists, transparent deliverables, and unambiguous entity naming.',
-        },
-        {
-          heading: 'Generative Engine Optimization (GEO) & Entity Signals',
-          body: 'Generative models weigh authority signals across your entire digital footprint — consistent JSON-LD markup, aligned social profiles, authoritative guides, and clear service definitions. At JEXORA SOLUTIONS, we combine technical SEO with AEO & GEO so your brand wins both classic search rankings and AI citations.',
-        },
-      ],
+      sections: [],
     },
     {
       slug: 'google-meta-click-to-whatsapp-funnel',
