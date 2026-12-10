@@ -746,33 +746,27 @@
       category: 'Social & Reels',
       categoryKey: 'creative',
       date: 'October 2026',
-      readTime: '5 min read',
-      author: 'JEXORA Creative Studio',
-      authorRole: 'Video & Social Media Team',
+      updatedDate: 'December 10, 2026',
+      dateIso: '2026-12-10',
+      readTime: '12 min read',
+      author: 'Jaya Sahu',
+      authorRole: 'Founder & Growth Strategist',
       serviceLink: 'Video & Reel Creation and Editing',
       image: '/assets/digital-marketing-growth.jpg',
+      imageAlt: 'The 3-Second Hook Formula: Turning Short-Form Reels Into Consistent Brand Growth',
+      richArticle: true,
+      seoTitle: 'The 3-Second Hook Formula for Instagram Reels | JEXORA',
+      seoKeywords:
+        '3 second hook formula Instagram Reels, short form reels hook ideas, Instagram Reels growth strategy for business, reels editing services, social media video hooks, 30 day reels content plan',
       title: 'The 3-Second Hook Formula: Turning Short-Form Reels Into Consistent Brand Growth',
       excerpt:
-        'Why most business reels stall under 300 views — and how kinetic pacing, visual hooks, and structured content calendars turn Instagram Reels and Shorts into lead machines.',
+        'Master the 3-second hook formula for Instagram Reels with 7 hook styles, industry scripts, a 5-part Reel framework, 15 content ideas, 9:16 specs, and a 30-day plan.',
       keyTakeaways: [
-        'Open every reel with a visual pattern interrupt and a bold on-screen hook inside the first 2 seconds.',
-        'Use crisp kinetic captions because a large share of mobile viewers watch initially on mute.',
-        'Separate organic community calendars from paid ad creative testing so each format hits its true KPI.',
+        'Use Second 1 (Visual Stop), Second 2 (Relevant Message), and Second 3 (Curiosity Payoff) to hold attention.',
+        'Apply 7 proven hook styles, 5 industry hook tables, 15 ready-to-film Reel ideas, and 9:16 technical specs.',
+        'Execute a consistent 30-day Reels calendar (3 Reels/week) and measure watch time, saves, shares & enquiries.',
       ],
-      sections: [
-        {
-          heading: 'Win the First Three Seconds or Lose the Scroll',
-          body: 'Algorithms reward watch time and replays. Slow logo intros and long greetings cause viewers to swipe away immediately. Start mid-action with a clear visual payoff, bold headline text, or a relatable customer problem.',
-        },
-        {
-          heading: 'Rhythm, Captions & Visual Polish',
-          body: 'Dynamic cut pacing every 2–3 seconds, clean typography aligned with your brand palette, and balanced audio keep retention curves strong. Pair every reel with a sharp custom cover thumbnail so your profile grid looks cohesive and authoritative.',
-        },
-        {
-          heading: 'From Views to Real Enquiries',
-          body: 'Every weekly content calendar should balance reach reels, authority explainers, and clear conversion prompts inviting viewers to DM, click your landing page, or connect on WhatsApp.',
-        },
-      ],
+      sections: [],
     },
     {
       slug: 'restaurants-hotels-local-seo-direct-bookings',
