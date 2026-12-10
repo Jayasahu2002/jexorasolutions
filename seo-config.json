@@ -190,6 +190,18 @@
       "ogImage": "https://jexorasolutions.com/assets/ind-restaurants.jpg",
       "priority": "0.85",
       "changefreq": "monthly"
+    },
+    "/blog/global-consultation-funnels-high-trust-brands": {
+      "label": "Blog: Global Consultation Funnels",
+      "title": "Global Consultation Funnels Across Borders & Time Zones | JEXORA",
+      "description": "Learn how to build a 7-stage high-trust global consultation funnel with automatic time-zone scheduling, lead qualification, CRM automation, and a 30-day launch plan.",
+      "keywords": "global consultation funnel, international client acquisition strategy, time zone appointment scheduling, international SEO agency, high trust consultation landing page, cross border lead generation",
+      "robots": "index, follow",
+      "ogTitle": "Building High-Trust Global Consultation Funnels Across Borders & Time Zones",
+      "ogDescription": "Learn how to build a 7-stage high-trust global consultation funnel with automatic time-zone scheduling, lead qualification, CRM automation, and a 30-day launch plan.",
+      "ogImage": "https://jexorasolutions.com/assets/ind-astrology.jpg",
+      "priority": "0.85",
+      "changefreq": "monthly"
     }
   }
 }
