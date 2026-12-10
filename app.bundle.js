@@ -617,7 +617,7 @@
       author: 'JEXORA SOLUTIONS Editorial Team',
       authorRole: 'SEO & Local Growth Team',
       serviceLink: 'SEO Optimization',
-      image: '/assets/blog-google-top-ranking-banner-v3.jpg',
+      image: '/assets/blog-google-top-ranking-banner-v4.jpg',
       imageAlt: 'JEXORA SOLUTIONS Small Business SEO Guide — How to Get Your Website on Top of Google Search',
       richArticle: true,
       seoTitle: 'How to Get Your Website on Top of Google Search | JEXORA',
